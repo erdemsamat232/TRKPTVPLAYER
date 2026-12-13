@@ -1,0 +1,4 @@
+C:\Users\ERDEM EV\AndroidStudioProjects\TRKPTVPLAYER\app\src\main\java\com\example\trkptvplayer\MainActivity.kt
+C:\Users\ERDEM EV\AndroidStudioProjects\TRKPTVPLAYER\app\src\main\java\com\example\trkptvplayer\ui\theme\Type.kt
+C:\Users\ERDEM EV\AndroidStudioProjects\TRKPTVPLAYER\app\src\main\java\com\example\trkptvplayer\ui\theme\Theme.kt
+C:\Users\ERDEM EV\AndroidStudioProjects\TRKPTVPLAYER\app\src\main\java\com\example\trkptvplayer\ui\theme\Color.kt

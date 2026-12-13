@@ -1,0 +1,626 @@
+-- Merging decision tree log ---
+manifest
+ADDED from C:\Users\ERDEM EV\AndroidStudioProjects\TRKPTVPLAYER\app\src\main\AndroidManifest.xml:2:1-30:12
+INJECTED from C:\Users\ERDEM EV\AndroidStudioProjects\TRKPTVPLAYER\app\src\main\AndroidManifest.xml:2:1-30:12
+INJECTED from C:\Users\ERDEM EV\AndroidStudioProjects\TRKPTVPLAYER\app\src\main\AndroidManifest.xml:2:1-30:12
+INJECTED from C:\Users\ERDEM EV\AndroidStudioProjects\TRKPTVPLAYER\app\src\main\AndroidManifest.xml:2:1-30:12
+MERGED from [com.google.accompanist:accompanist-permissions:0.37.3] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\52ec081ea3ca96c8182f1e572a52fc1a\transformed\accompanist-permissions-0.37.3\AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.compose.material3.adaptive:adaptive-navigation-android:1.3.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\2f9f6dadc0168485514816345ec51cc2\transformed\adaptive-navigation\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material3.adaptive:adaptive-navigation3-android:1.3.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\bfa0a6e9d113d47b90edc2e6c6ecd6c1\transformed\adaptive-navigation3\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material3.adaptive:adaptive-layout-android:1.3.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\0b5dda4dee2ce63bd8a90711f0f0b360\transformed\adaptive-layout\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.material3.adaptive:adaptive-android:1.3.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\c9746dee37f528a369cf1e7b93307f6f\transformed\adaptive\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.camera:camera-video:1.6.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\95f290eae9e955b839e7e05e17883164\transformed\camera-video-1.6.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.camera:camera-camera2-pipe:1.6.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\c5ead25c68859a333ad29812bcbe1bec\transformed\camera-camera2-pipe-1.6.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.camera:camera-view:1.6.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\3d61b93bb7313a0cdceff1db557c67ee\transformed\camera-view-1.6.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.camera:camera-lifecycle:1.6.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\21a4713649bb2e92078ff852add20792\transformed\camera-lifecycle-1.6.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.camera:camera-camera2:1.6.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\0afd20dfda702fba9548d5b7e66d9782\transformed\camera-camera2-1.6.1\AndroidManifest.xml:17:1-36:12
+MERGED from [androidx.camera:camera-core:1.6.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\a5c5a0d06e5b476c8b675e9250eb9eea\transformed\camera-core-1.6.1\AndroidManifest.xml:17:1-36:12
+MERGED from [io.coil-kt:coil-compose:2.7.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\9c33fdcc9223c171318e394c3d0bbca4\transformed\coil-compose-2.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [io.coil-kt:coil-compose-base:2.7.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\ef13cd1a59e21825beb5eaf7a4883fec\transformed\coil-compose-base-2.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.11.2] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\6c36f2b9f67af9767ba65897e6a92d81\transformed\foundation-layout\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-ripple-android:1.11.2] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\9d07c6225dac97c6ccedc674b439faa0\transformed\material-ripple\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-android:1.11.2] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\cc2ba1715429a93ffd2006ba21a8e4f6\transformed\foundation\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-core-android:1.11.2] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\1ca97f5c9196b41647dd7bd4bec4edeb\transformed\animation-core\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-android:1.11.2] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\c2ff8c19497da5ddc4d0b81f808a9465\transformed\animation\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.11.2] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\f3ffc77236c02eb2e59f7e885daebe28\transformed\ui-tooling-data\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-unit-android:1.11.2] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\e810f94d242f8c84047c932475a4b444\transformed\ui-unit\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-util-android:1.11.2] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\f3120cbc52431c9127bbd822e41b262a\transformed\ui-util\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-text-android:1.11.2] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\d7fe1aa01a5a323b41df8544444d6254\transformed\ui-text\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-geometry-android:1.11.2] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\cc84f5a89453817fd480940f32018f10\transformed\ui-geometry\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.11.2] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\f3cfef7e4311676975360c62ed4c3d09\transformed\ui-tooling-preview\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.ui:ui-graphics-android:1.11.2] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\82114c30e6bb18364255baa92a904e26\transformed\ui-graphics\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-android:1.11.2] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\464d55f43fd7a8dbc33dc5ecf0cb64bf\transformed\ui-tooling\AndroidManifest.xml:17:1-28:12
+MERGED from [androidx.compose.material3:material3-android:1.4.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\29025f103eeeccdffeebc2e1f0fe48a5\transformed\material3\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.activity:activity-ktx:1.13.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\7377655519fe5637356058635053352d\transformed\activity-ktx-1.13.0\AndroidManifest.xml:2:1-7:12
+MERGED from [io.coil-kt:coil:2.7.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\06182f4d07e68957a24b0421c16f42f8\transformed\coil-2.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [io.coil-kt:coil-base:2.7.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\17afcacda4d50578ff09642d7bc7ccf8\transformed\coil-base-2.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\0b88524d93533c8505429e1e82c42758\transformed\customview-poolingcontainer-1.0.0\AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\8219be4a264e1cdd664a889e1581e742\transformed\appcompat-resources-1.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.appcompat:appcompat:1.6.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\6a6802eb4c124a04e7a60b8dba3c2883\transformed\appcompat-1.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.emoji2:emoji2-views-helper:1.4.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\99ee3cf9825a80ef65e8d53877bf4aa5\transformed\emoji2-views-helper-1.4.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.4.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\2115fddd37b0d987bec3d67896594f21\transformed\emoji2-1.4.0\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.11.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\d2bd43d5d153badb8a770552bec07838\transformed\lifecycle-process-2.11.1\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.11.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\da5a4c758ee9376d5c119fedb08920e0\transformed\lifecycle-runtime-ktx\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.11.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\1699915bbb4f553df5c31db5f7e85ff1\transformed\lifecycle-runtime\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.11.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\bd17059fc33dd3ffe002d6faaef0f6dd\transformed\lifecycle-livedata-core-ktx-2.11.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.11.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\f4f7319260bb6a84d1967dd079098d23\transformed\lifecycle-runtime-compose\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigationevent:navigationevent-android:1.0.2] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\6c5c15b79105b85a510eabadd211024d\transformed\navigationevent\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigationevent:navigationevent-compose-android:1.0.2] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\7814df9809b52c1ed47dc36a2b1907c6\transformed\navigationevent-compose\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-annotation-android:1.11.2] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\7c8160aec744496aa26d71279e922cf5\transformed\runtime-annotation\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-retain-android:1.11.2] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\3686d598c730d6ad1e017e3a5fa6572f\transformed\runtime-retain\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-android:1.11.2] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\3794fadf4d35fa22805d89f199c6bb47\transformed\runtime\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.11.2] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\97105a3ddd7e93747a03a208fb52dc8f\transformed\runtime-saveable\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.savedstate:savedstate-ktx:1.4.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\ea098d2aeff47c5fce8b4e0b12afaadb\transformed\savedstate-ktx-1.4.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.savedstate:savedstate-compose-android:1.4.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\8b8edf03d747ae66517b5a5e50820ec1\transformed\savedstate-compose\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.gms:play-services-location:21.3.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\f9b1d45d9b380b7f052fc5cf9d70df0f\transformed\play-services-location-21.3.0\AndroidManifest.xml:2:1-8:12
+MERGED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\49209a745ef4a6dd5501deef40c91c0e\transformed\play-services-base-18.5.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\d12fe871508e61c5299a8d00b41093f9\transformed\play-services-tasks-18.2.0\AndroidManifest.xml:2:1-5:12
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\e77bae82ffdb07c604ccc3d09da6ffdf\transformed\play-services-basement-18.4.0\AndroidManifest.xml:2:1-9:12
+MERGED from [androidx.fragment:fragment:1.3.6] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\a0cdc77b06c89d3d90fcf853e0852c07\transformed\fragment-1.3.6\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.savedstate:savedstate-android:1.4.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\3b3e60758c316fb2624842ee818ee6fc\transformed\savedstate\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core-ktx:1.18.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\aeecfff44d214db0d4fb7e7319adb5ff\transformed\core-ktx-1.18.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.camera.viewfinder:viewfinder-core:1.5.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\2f647511b3237b218556105d1bcee4ad\transformed\viewfinder-core-1.5.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.window:window-core-android:1.5.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\0f51493d16eb5cad79b394ea0e9680b2\transformed\window-core\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.window:window:1.5.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\afa6455a90624fa21aff87368e366ff0\transformed\window-1.5.0\AndroidManifest.xml:17:1-31:12
+MERGED from [androidx.autofill:autofill:1.0.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\646a9ebf0b6b0a9a86cda91fd178e198\transformed\autofill-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.transition:transition:1.6.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\72e7bf728a3cf28dbe47e24137992415\transformed\transition-1.6.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.graphics:graphics-path:1.0.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\06fd63bc5545731e3a23c396a100ae1e\transformed\graphics-path-1.0.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\930181b949a7d838583b845ba6d5c6cb\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\44330dd1aeebcb533fb968f5780e16c2\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\5b07c8caf50c684bd72439e3965fadd1\transformed\vectordrawable-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\56da37260ef4e7f82718d057b77b3013\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\f15df5d3e13d86d3e65ee924dd661ad1\transformed\drawerlayout-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\214de1f31bf15cc83136ed5ed8bb41a5\transformed\loader-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\597f539fb99bafa2eaf6a7e313d4c0c8\transformed\viewpager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.customview:customview:1.0.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\5cd8a2d414df8322b3303d04f72cac27\transformed\customview-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core:1.18.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\e839f70a545829e8ff28e8e78ffea760\transformed\core-1.18.0\AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate-android:2.11.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\fc1ce7720e5fe0f999803854f88fe9a9\transformed\lifecycle-viewmodel-savedstate\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.11.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\64ac623d748cae74e752ab39b1d6c979\transformed\lifecycle-viewmodel-compose\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.11.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\c222b7beba88418b77aa6c1e688a1502\transformed\lifecycle-viewmodel-2.11.1\AndroidManifest.xml:2:1-5:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.11.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\e929a74b46b7d8b562be9d860b1f758c\transformed\lifecycle-viewmodel\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.11.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\e45a3fa3bd92e661bb579d4d324b29ae\transformed\lifecycle-viewmodel-ktx-2.11.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.11.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\5294daf10e44d8d0d7b126391c8a8f9a\transformed\lifecycle-livedata-core-2.11.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.11.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\cdcd1c85f074535cbb30d25d5310f109\transformed\lifecycle-livedata-2.11.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-navigation3-android:2.11.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\968870fa00646b1d1bd6528aea467671\transformed\lifecycle-viewmodel-navigation3\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation3:navigation3-runtime-android:1.1.2] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\603d603d90dd9e59391b1d6cf4fe8d9d\transformed\navigation3-runtime\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation3:navigation3-ui-android:1.1.2] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\a09cd242bc5ac307295f2e33f2f01657\transformed\navigation3-ui\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-icons-extended-android:1.7.8] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\782161060a838f33bd79823b23878354\transformed\material-icons-extended-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.8] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\652269f67f26ca4dbfbce21327b012ff\transformed\material-icons-core-release\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.accompanist:accompanist-drawablepainter:0.32.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\fc58b439ee6695bcc6b2c7dd39a1085d\transformed\accompanist-drawablepainter-0.32.0\AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.compose.ui:ui-android:1.11.2] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\9bf33f148d6ae22636a7a98f9f5cfbc4\transformed\ui\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-test-manifest:1.11.2] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\3eae77a90e7d13a490b84c339524b3ea\transformed\ui-test-manifest-1.11.2\AndroidManifest.xml:17:1-29:12
+MERGED from [androidx.activity:activity:1.13.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\ffdf8c59ae752db81148f3d8dede4eb9\transformed\activity-1.13.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.activity:activity-compose:1.13.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\55015d795a41413db7a9c686612b9398\transformed\activity-compose-1.13.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.room:room-runtime-android:2.8.4] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\01cd09f758c1042fce25618471e7cef6\transformed\room-runtime\AndroidManifest.xml:17:1-31:12
+MERGED from [androidx.room:room-ktx:2.8.4] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\afc85a2069e7228251a4862960143918\transformed\room-ktx-2.8.4\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.datastore:datastore-core-android:1.2.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\29de60c1e0112ec9c2ec91a975588923\transformed\datastore-core\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.datastore:datastore-preferences-core-android:1.2.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\8c30a4d612a325a630b6b678d4921476\transformed\datastore-preferences-core\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.datastore:datastore-android:1.2.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\94a1a11c19a8cf9567c48f7a261976e7\transformed\datastore\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.datastore:datastore-preferences-android:1.2.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\230dc42955f3321c0c793adabffd9170\transformed\datastore-preferences\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core-backported-fixes:1.0.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\6f8cff9a51b77fc94437eccc08c45404\transformed\core-backported-fixes-1.0.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.media3:media3-muxer:1.9.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\898963c2a1be4f009965de6c697eef6e\transformed\media3-muxer-1.9.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.media3:media3-container:1.9.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\6aa0d5735ac1d8662d19fb13442bdf09\transformed\media3-container-1.9.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.media3:media3-common:1.9.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\6d2b39c74bb75ff542232965f7052b70\transformed\media3-common-1.9.0\AndroidManifest.xml:17:1-24:12
+MERGED from [com.squareup.okhttp3:okhttp-android:5.3.2] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\64c6a16983e6065d6e70bf8a82481dfd\transformed\okhttp-release\AndroidManifest.xml:2:1-22:12
+MERGED from [androidx.core:core-viewtree:1.0.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\1878e5d5964a650efb02b9c86dbeeabd\transformed\core-viewtree-1.0.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.camera.featurecombinationquery:featurecombinationquery:1.6.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\ed500be5e9e0358c1bbf8707db5e94ad\transformed\featurecombinationquery-1.6.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\7ed3dde1ed133f2924980a764378ef46\transformed\profileinstaller-1.4.0\AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.startup:startup-runtime:1.2.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\e9a48a35587f03161108da0892d03732\transformed\startup-runtime-1.2.0\AndroidManifest.xml:17:1-31:12
+MERGED from [androidx.tracing:tracing-ktx:1.3.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\ec8d447a0b7cff7860b7fa5db36d8120\transformed\tracing-ktx-1.3.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.tracing:tracing-android:1.3.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\491bbe48882cc8456d81d718bab444e4\transformed\tracing\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.annotation:annotation-experimental:1.5.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\cfb891cdfbd0a85bd51765c54fd21064\transformed\annotation-experimental-1.5.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.exifinterface:exifinterface:1.4.2] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\cb752309e3ce8690718f5192a9422110\transformed\exifinterface-1.4.2\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\a025ccca698823dc7d0effcd1e2dd682\transformed\core-runtime-2.2.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\5e48201f21ec582c6d5a62f39eb2dde1\transformed\interpolator-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\81d16e8f9b277de28e6950fce200a758\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.sqlite:sqlite-framework-android:2.6.2] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\8511b39ce853a8b5d02b400cc364eaf3\transformed\sqlite-framework\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.sqlite:sqlite-android:2.6.2] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\f0c76d91b820c0bac61db43d3cd1c862\transformed\sqlite\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\b156f660f02b6a3570d6df24de5f787c\transformed\cursoradapter-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\b6f5b2920f90eeec35fbd5e5b102af84\transformed\documentfile-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\dfc8fa58ef17b7cff22443beac744466\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.print:print:1.0.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\d483786aeebf46b2c12f1b66f524d731\transformed\print-1.0.0\AndroidManifest.xml:17:1-22:12
+	package
+		INJECTED from C:\Users\ERDEM EV\AndroidStudioProjects\TRKPTVPLAYER\app\src\main\AndroidManifest.xml
+	android:versionName
+		INJECTED from C:\Users\ERDEM EV\AndroidStudioProjects\TRKPTVPLAYER\app\src\main\AndroidManifest.xml
+	xmlns:tools
+		ADDED from C:\Users\ERDEM EV\AndroidStudioProjects\TRKPTVPLAYER\app\src\main\AndroidManifest.xml:3:5-51
+	android:versionCode
+		INJECTED from C:\Users\ERDEM EV\AndroidStudioProjects\TRKPTVPLAYER\app\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from C:\Users\ERDEM EV\AndroidStudioProjects\TRKPTVPLAYER\app\src\main\AndroidManifest.xml:2:11-69
+uses-permission#android.permission.INTERNET
+ADDED from C:\Users\ERDEM EV\AndroidStudioProjects\TRKPTVPLAYER\app\src\main\AndroidManifest.xml:5:5-67
+MERGED from [com.squareup.okhttp3:okhttp-android:5.3.2] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\64c6a16983e6065d6e70bf8a82481dfd\transformed\okhttp-release\AndroidManifest.xml:8:5-67
+MERGED from [com.squareup.okhttp3:okhttp-android:5.3.2] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\64c6a16983e6065d6e70bf8a82481dfd\transformed\okhttp-release\AndroidManifest.xml:8:5-67
+	android:name
+		ADDED from C:\Users\ERDEM EV\AndroidStudioProjects\TRKPTVPLAYER\app\src\main\AndroidManifest.xml:5:22-64
+application
+ADDED from C:\Users\ERDEM EV\AndroidStudioProjects\TRKPTVPLAYER\app\src\main\AndroidManifest.xml:7:5-28:19
+INJECTED from C:\Users\ERDEM EV\AndroidStudioProjects\TRKPTVPLAYER\app\src\main\AndroidManifest.xml:7:5-28:19
+MERGED from [androidx.camera:camera-camera2:1.6.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\0afd20dfda702fba9548d5b7e66d9782\transformed\camera-camera2-1.6.1\AndroidManifest.xml:23:5-34:19
+MERGED from [androidx.camera:camera-camera2:1.6.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\0afd20dfda702fba9548d5b7e66d9782\transformed\camera-camera2-1.6.1\AndroidManifest.xml:23:5-34:19
+MERGED from [androidx.camera:camera-core:1.6.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\a5c5a0d06e5b476c8b675e9250eb9eea\transformed\camera-core-1.6.1\AndroidManifest.xml:23:5-34:19
+MERGED from [androidx.camera:camera-core:1.6.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\a5c5a0d06e5b476c8b675e9250eb9eea\transformed\camera-core-1.6.1\AndroidManifest.xml:23:5-34:19
+MERGED from [androidx.compose.ui:ui-tooling-android:1.11.2] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\464d55f43fd7a8dbc33dc5ecf0cb64bf\transformed\ui-tooling\AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.compose.ui:ui-tooling-android:1.11.2] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\464d55f43fd7a8dbc33dc5ecf0cb64bf\transformed\ui-tooling\AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.emoji2:emoji2:1.4.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\2115fddd37b0d987bec3d67896594f21\transformed\emoji2-1.4.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.4.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\2115fddd37b0d987bec3d67896594f21\transformed\emoji2-1.4.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.11.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\d2bd43d5d153badb8a770552bec07838\transformed\lifecycle-process-2.11.1\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.11.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\d2bd43d5d153badb8a770552bec07838\transformed\lifecycle-process-2.11.1\AndroidManifest.xml:23:5-33:19
+MERGED from [com.google.android.gms:play-services-location:21.3.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\f9b1d45d9b380b7f052fc5cf9d70df0f\transformed\play-services-location-21.3.0\AndroidManifest.xml:6:5-20
+MERGED from [com.google.android.gms:play-services-location:21.3.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\f9b1d45d9b380b7f052fc5cf9d70df0f\transformed\play-services-location-21.3.0\AndroidManifest.xml:6:5-20
+MERGED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\49209a745ef4a6dd5501deef40c91c0e\transformed\play-services-base-18.5.0\AndroidManifest.xml:4:5-6:19
+MERGED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\49209a745ef4a6dd5501deef40c91c0e\transformed\play-services-base-18.5.0\AndroidManifest.xml:4:5-6:19
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\d12fe871508e61c5299a8d00b41093f9\transformed\play-services-tasks-18.2.0\AndroidManifest.xml:4:5-20
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\d12fe871508e61c5299a8d00b41093f9\transformed\play-services-tasks-18.2.0\AndroidManifest.xml:4:5-20
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\e77bae82ffdb07c604ccc3d09da6ffdf\transformed\play-services-basement-18.4.0\AndroidManifest.xml:5:5-7:19
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\e77bae82ffdb07c604ccc3d09da6ffdf\transformed\play-services-basement-18.4.0\AndroidManifest.xml:5:5-7:19
+MERGED from [androidx.window:window:1.5.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\afa6455a90624fa21aff87368e366ff0\transformed\window-1.5.0\AndroidManifest.xml:22:5-29:19
+MERGED from [androidx.window:window:1.5.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\afa6455a90624fa21aff87368e366ff0\transformed\window-1.5.0\AndroidManifest.xml:22:5-29:19
+MERGED from [androidx.core:core:1.18.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\e839f70a545829e8ff28e8e78ffea760\transformed\core-1.18.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.18.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\e839f70a545829e8ff28e8e78ffea760\transformed\core-1.18.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.compose.ui:ui-test-manifest:1.11.2] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\3eae77a90e7d13a490b84c339524b3ea\transformed\ui-test-manifest-1.11.2\AndroidManifest.xml:22:5-27:19
+MERGED from [androidx.compose.ui:ui-test-manifest:1.11.2] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\3eae77a90e7d13a490b84c339524b3ea\transformed\ui-test-manifest-1.11.2\AndroidManifest.xml:22:5-27:19
+MERGED from [androidx.room:room-runtime-android:2.8.4] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\01cd09f758c1042fce25618471e7cef6\transformed\room-runtime\AndroidManifest.xml:23:5-29:19
+MERGED from [androidx.room:room-runtime-android:2.8.4] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\01cd09f758c1042fce25618471e7cef6\transformed\room-runtime\AndroidManifest.xml:23:5-29:19
+MERGED from [com.squareup.okhttp3:okhttp-android:5.3.2] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\64c6a16983e6065d6e70bf8a82481dfd\transformed\okhttp-release\AndroidManifest.xml:10:5-20:19
+MERGED from [com.squareup.okhttp3:okhttp-android:5.3.2] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\64c6a16983e6065d6e70bf8a82481dfd\transformed\okhttp-release\AndroidManifest.xml:10:5-20:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\7ed3dde1ed133f2924980a764378ef46\transformed\profileinstaller-1.4.0\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\7ed3dde1ed133f2924980a764378ef46\transformed\profileinstaller-1.4.0\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.2.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\e9a48a35587f03161108da0892d03732\transformed\startup-runtime-1.2.0\AndroidManifest.xml:23:5-29:19
+MERGED from [androidx.startup:startup-runtime:1.2.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\e9a48a35587f03161108da0892d03732\transformed\startup-runtime-1.2.0\AndroidManifest.xml:23:5-29:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\81d16e8f9b277de28e6950fce200a758\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\81d16e8f9b277de28e6950fce200a758\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+	android:extractNativeLibs
+		INJECTED from C:\Users\ERDEM EV\AndroidStudioProjects\TRKPTVPLAYER\app\src\main\AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.18.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\e839f70a545829e8ff28e8e78ffea760\transformed\core-1.18.0\AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from C:\Users\ERDEM EV\AndroidStudioProjects\TRKPTVPLAYER\app\src\main\AndroidManifest.xml:14:9-35
+	android:label
+		ADDED from C:\Users\ERDEM EV\AndroidStudioProjects\TRKPTVPLAYER\app\src\main\AndroidManifest.xml:12:9-41
+	android:fullBackupContent
+		ADDED from C:\Users\ERDEM EV\AndroidStudioProjects\TRKPTVPLAYER\app\src\main\AndroidManifest.xml:10:9-54
+	android:roundIcon
+		ADDED from C:\Users\ERDEM EV\AndroidStudioProjects\TRKPTVPLAYER\app\src\main\AndroidManifest.xml:13:9-54
+	android:icon
+		ADDED from C:\Users\ERDEM EV\AndroidStudioProjects\TRKPTVPLAYER\app\src\main\AndroidManifest.xml:11:9-43
+	android:allowBackup
+		ADDED from C:\Users\ERDEM EV\AndroidStudioProjects\TRKPTVPLAYER\app\src\main\AndroidManifest.xml:8:9-35
+	android:theme
+		ADDED from C:\Users\ERDEM EV\AndroidStudioProjects\TRKPTVPLAYER\app\src\main\AndroidManifest.xml:15:9-52
+	android:dataExtractionRules
+		ADDED from C:\Users\ERDEM EV\AndroidStudioProjects\TRKPTVPLAYER\app\src\main\AndroidManifest.xml:9:9-65
+activity#com.example.trkptvplayer.MainActivity
+ADDED from C:\Users\ERDEM EV\AndroidStudioProjects\TRKPTVPLAYER\app\src\main\AndroidManifest.xml:16:9-27:20
+	android:label
+		ADDED from C:\Users\ERDEM EV\AndroidStudioProjects\TRKPTVPLAYER\app\src\main\AndroidManifest.xml:19:13-45
+	android:windowSoftInputMode
+		ADDED from C:\Users\ERDEM EV\AndroidStudioProjects\TRKPTVPLAYER\app\src\main\AndroidManifest.xml:21:13-55
+	android:exported
+		ADDED from C:\Users\ERDEM EV\AndroidStudioProjects\TRKPTVPLAYER\app\src\main\AndroidManifest.xml:18:13-36
+	android:theme
+		ADDED from C:\Users\ERDEM EV\AndroidStudioProjects\TRKPTVPLAYER\app\src\main\AndroidManifest.xml:20:13-56
+	android:name
+		ADDED from C:\Users\ERDEM EV\AndroidStudioProjects\TRKPTVPLAYER\app\src\main\AndroidManifest.xml:17:13-41
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from C:\Users\ERDEM EV\AndroidStudioProjects\TRKPTVPLAYER\app\src\main\AndroidManifest.xml:22:13-26:29
+action#android.intent.action.MAIN
+ADDED from C:\Users\ERDEM EV\AndroidStudioProjects\TRKPTVPLAYER\app\src\main\AndroidManifest.xml:23:17-69
+	android:name
+		ADDED from C:\Users\ERDEM EV\AndroidStudioProjects\TRKPTVPLAYER\app\src\main\AndroidManifest.xml:23:25-66
+category#android.intent.category.LAUNCHER
+ADDED from C:\Users\ERDEM EV\AndroidStudioProjects\TRKPTVPLAYER\app\src\main\AndroidManifest.xml:25:17-77
+	android:name
+		ADDED from C:\Users\ERDEM EV\AndroidStudioProjects\TRKPTVPLAYER\app\src\main\AndroidManifest.xml:25:27-74
+uses-sdk
+INJECTED from C:\Users\ERDEM EV\AndroidStudioProjects\TRKPTVPLAYER\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from C:\Users\ERDEM EV\AndroidStudioProjects\TRKPTVPLAYER\app\src\main\AndroidManifest.xml
+INJECTED from C:\Users\ERDEM EV\AndroidStudioProjects\TRKPTVPLAYER\app\src\main\AndroidManifest.xml
+MERGED from [com.google.accompanist:accompanist-permissions:0.37.3] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\52ec081ea3ca96c8182f1e572a52fc1a\transformed\accompanist-permissions-0.37.3\AndroidManifest.xml:21:5-44
+MERGED from [com.google.accompanist:accompanist-permissions:0.37.3] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\52ec081ea3ca96c8182f1e572a52fc1a\transformed\accompanist-permissions-0.37.3\AndroidManifest.xml:21:5-44
+MERGED from [androidx.compose.material3.adaptive:adaptive-navigation-android:1.3.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\2f9f6dadc0168485514816345ec51cc2\transformed\adaptive-navigation\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material3.adaptive:adaptive-navigation-android:1.3.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\2f9f6dadc0168485514816345ec51cc2\transformed\adaptive-navigation\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material3.adaptive:adaptive-navigation3-android:1.3.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\bfa0a6e9d113d47b90edc2e6c6ecd6c1\transformed\adaptive-navigation3\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material3.adaptive:adaptive-navigation3-android:1.3.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\bfa0a6e9d113d47b90edc2e6c6ecd6c1\transformed\adaptive-navigation3\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material3.adaptive:adaptive-layout-android:1.3.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\0b5dda4dee2ce63bd8a90711f0f0b360\transformed\adaptive-layout\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material3.adaptive:adaptive-layout-android:1.3.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\0b5dda4dee2ce63bd8a90711f0f0b360\transformed\adaptive-layout\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material3.adaptive:adaptive-android:1.3.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\c9746dee37f528a369cf1e7b93307f6f\transformed\adaptive\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material3.adaptive:adaptive-android:1.3.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\c9746dee37f528a369cf1e7b93307f6f\transformed\adaptive\AndroidManifest.xml:20:5-44
+MERGED from [androidx.camera:camera-video:1.6.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\95f290eae9e955b839e7e05e17883164\transformed\camera-video-1.6.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera:camera-video:1.6.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\95f290eae9e955b839e7e05e17883164\transformed\camera-video-1.6.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera:camera-camera2-pipe:1.6.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\c5ead25c68859a333ad29812bcbe1bec\transformed\camera-camera2-pipe-1.6.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera:camera-camera2-pipe:1.6.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\c5ead25c68859a333ad29812bcbe1bec\transformed\camera-camera2-pipe-1.6.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera:camera-view:1.6.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\3d61b93bb7313a0cdceff1db557c67ee\transformed\camera-view-1.6.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera:camera-view:1.6.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\3d61b93bb7313a0cdceff1db557c67ee\transformed\camera-view-1.6.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera:camera-lifecycle:1.6.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\21a4713649bb2e92078ff852add20792\transformed\camera-lifecycle-1.6.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera:camera-lifecycle:1.6.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\21a4713649bb2e92078ff852add20792\transformed\camera-lifecycle-1.6.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera:camera-camera2:1.6.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\0afd20dfda702fba9548d5b7e66d9782\transformed\camera-camera2-1.6.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.camera:camera-camera2:1.6.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\0afd20dfda702fba9548d5b7e66d9782\transformed\camera-camera2-1.6.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.camera:camera-core:1.6.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\a5c5a0d06e5b476c8b675e9250eb9eea\transformed\camera-core-1.6.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.camera:camera-core:1.6.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\a5c5a0d06e5b476c8b675e9250eb9eea\transformed\camera-core-1.6.1\AndroidManifest.xml:21:5-44
+MERGED from [io.coil-kt:coil-compose:2.7.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\9c33fdcc9223c171318e394c3d0bbca4\transformed\coil-compose-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-compose:2.7.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\9c33fdcc9223c171318e394c3d0bbca4\transformed\coil-compose-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-compose-base:2.7.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\ef13cd1a59e21825beb5eaf7a4883fec\transformed\coil-compose-base-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-compose-base:2.7.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\ef13cd1a59e21825beb5eaf7a4883fec\transformed\coil-compose-base-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.11.2] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\6c36f2b9f67af9767ba65897e6a92d81\transformed\foundation-layout\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.11.2] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\6c36f2b9f67af9767ba65897e6a92d81\transformed\foundation-layout\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.11.2] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\9d07c6225dac97c6ccedc674b439faa0\transformed\material-ripple\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.11.2] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\9d07c6225dac97c6ccedc674b439faa0\transformed\material-ripple\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.11.2] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\cc2ba1715429a93ffd2006ba21a8e4f6\transformed\foundation\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.11.2] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\cc2ba1715429a93ffd2006ba21a8e4f6\transformed\foundation\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.11.2] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\1ca97f5c9196b41647dd7bd4bec4edeb\transformed\animation-core\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.11.2] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\1ca97f5c9196b41647dd7bd4bec4edeb\transformed\animation-core\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.11.2] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\c2ff8c19497da5ddc4d0b81f808a9465\transformed\animation\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.11.2] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\c2ff8c19497da5ddc4d0b81f808a9465\transformed\animation\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.11.2] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\f3ffc77236c02eb2e59f7e885daebe28\transformed\ui-tooling-data\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.11.2] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\f3ffc77236c02eb2e59f7e885daebe28\transformed\ui-tooling-data\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.11.2] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\e810f94d242f8c84047c932475a4b444\transformed\ui-unit\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.11.2] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\e810f94d242f8c84047c932475a4b444\transformed\ui-unit\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.11.2] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\f3120cbc52431c9127bbd822e41b262a\transformed\ui-util\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.11.2] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\f3120cbc52431c9127bbd822e41b262a\transformed\ui-util\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.11.2] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\d7fe1aa01a5a323b41df8544444d6254\transformed\ui-text\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.11.2] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\d7fe1aa01a5a323b41df8544444d6254\transformed\ui-text\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.11.2] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\cc84f5a89453817fd480940f32018f10\transformed\ui-geometry\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.11.2] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\cc84f5a89453817fd480940f32018f10\transformed\ui-geometry\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.11.2] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\f3cfef7e4311676975360c62ed4c3d09\transformed\ui-tooling-preview\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.11.2] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\f3cfef7e4311676975360c62ed4c3d09\transformed\ui-tooling-preview\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.11.2] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\82114c30e6bb18364255baa92a904e26\transformed\ui-graphics\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.11.2] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\82114c30e6bb18364255baa92a904e26\transformed\ui-graphics\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-android:1.11.2] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\464d55f43fd7a8dbc33dc5ecf0cb64bf\transformed\ui-tooling\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-android:1.11.2] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\464d55f43fd7a8dbc33dc5ecf0cb64bf\transformed\ui-tooling\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material3:material3-android:1.4.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\29025f103eeeccdffeebc2e1f0fe48a5\transformed\material3\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material3:material3-android:1.4.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\29025f103eeeccdffeebc2e1f0fe48a5\transformed\material3\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity-ktx:1.13.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\7377655519fe5637356058635053352d\transformed\activity-ktx-1.13.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.13.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\7377655519fe5637356058635053352d\transformed\activity-ktx-1.13.0\AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil:2.7.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\06182f4d07e68957a24b0421c16f42f8\transformed\coil-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil:2.7.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\06182f4d07e68957a24b0421c16f42f8\transformed\coil-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-base:2.7.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\17afcacda4d50578ff09642d7bc7ccf8\transformed\coil-base-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-base:2.7.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\17afcacda4d50578ff09642d7bc7ccf8\transformed\coil-base-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\0b88524d93533c8505429e1e82c42758\transformed\customview-poolingcontainer-1.0.0\AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\0b88524d93533c8505429e1e82c42758\transformed\customview-poolingcontainer-1.0.0\AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\8219be4a264e1cdd664a889e1581e742\transformed\appcompat-resources-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\8219be4a264e1cdd664a889e1581e742\transformed\appcompat-resources-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat:1.6.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\6a6802eb4c124a04e7a60b8dba3c2883\transformed\appcompat-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat:1.6.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\6a6802eb4c124a04e7a60b8dba3c2883\transformed\appcompat-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.4.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\99ee3cf9825a80ef65e8d53877bf4aa5\transformed\emoji2-views-helper-1.4.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.4.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\99ee3cf9825a80ef65e8d53877bf4aa5\transformed\emoji2-views-helper-1.4.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.4.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\2115fddd37b0d987bec3d67896594f21\transformed\emoji2-1.4.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.4.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\2115fddd37b0d987bec3d67896594f21\transformed\emoji2-1.4.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.11.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\d2bd43d5d153badb8a770552bec07838\transformed\lifecycle-process-2.11.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.11.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\d2bd43d5d153badb8a770552bec07838\transformed\lifecycle-process-2.11.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.11.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\da5a4c758ee9376d5c119fedb08920e0\transformed\lifecycle-runtime-ktx\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.11.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\da5a4c758ee9376d5c119fedb08920e0\transformed\lifecycle-runtime-ktx\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.11.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\1699915bbb4f553df5c31db5f7e85ff1\transformed\lifecycle-runtime\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.11.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\1699915bbb4f553df5c31db5f7e85ff1\transformed\lifecycle-runtime\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.11.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\bd17059fc33dd3ffe002d6faaef0f6dd\transformed\lifecycle-livedata-core-ktx-2.11.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.11.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\bd17059fc33dd3ffe002d6faaef0f6dd\transformed\lifecycle-livedata-core-ktx-2.11.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.11.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\f4f7319260bb6a84d1967dd079098d23\transformed\lifecycle-runtime-compose\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.11.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\f4f7319260bb6a84d1967dd079098d23\transformed\lifecycle-runtime-compose\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigationevent:navigationevent-android:1.0.2] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\6c5c15b79105b85a510eabadd211024d\transformed\navigationevent\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigationevent:navigationevent-android:1.0.2] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\6c5c15b79105b85a510eabadd211024d\transformed\navigationevent\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigationevent:navigationevent-compose-android:1.0.2] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\7814df9809b52c1ed47dc36a2b1907c6\transformed\navigationevent-compose\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigationevent:navigationevent-compose-android:1.0.2] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\7814df9809b52c1ed47dc36a2b1907c6\transformed\navigationevent-compose\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-annotation-android:1.11.2] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\7c8160aec744496aa26d71279e922cf5\transformed\runtime-annotation\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-annotation-android:1.11.2] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\7c8160aec744496aa26d71279e922cf5\transformed\runtime-annotation\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-retain-android:1.11.2] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\3686d598c730d6ad1e017e3a5fa6572f\transformed\runtime-retain\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-retain-android:1.11.2] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\3686d598c730d6ad1e017e3a5fa6572f\transformed\runtime-retain\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.11.2] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\3794fadf4d35fa22805d89f199c6bb47\transformed\runtime\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.11.2] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\3794fadf4d35fa22805d89f199c6bb47\transformed\runtime\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.11.2] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\97105a3ddd7e93747a03a208fb52dc8f\transformed\runtime-saveable\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.11.2] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\97105a3ddd7e93747a03a208fb52dc8f\transformed\runtime-saveable\AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.4.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\ea098d2aeff47c5fce8b4e0b12afaadb\transformed\savedstate-ktx-1.4.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.4.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\ea098d2aeff47c5fce8b4e0b12afaadb\transformed\savedstate-ktx-1.4.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate-compose-android:1.4.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\8b8edf03d747ae66517b5a5e50820ec1\transformed\savedstate-compose\AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate-compose-android:1.4.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\8b8edf03d747ae66517b5a5e50820ec1\transformed\savedstate-compose\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-location:21.3.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\f9b1d45d9b380b7f052fc5cf9d70df0f\transformed\play-services-location-21.3.0\AndroidManifest.xml:4:5-44
+MERGED from [com.google.android.gms:play-services-location:21.3.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\f9b1d45d9b380b7f052fc5cf9d70df0f\transformed\play-services-location-21.3.0\AndroidManifest.xml:4:5-44
+MERGED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\49209a745ef4a6dd5501deef40c91c0e\transformed\play-services-base-18.5.0\AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\49209a745ef4a6dd5501deef40c91c0e\transformed\play-services-base-18.5.0\AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\d12fe871508e61c5299a8d00b41093f9\transformed\play-services-tasks-18.2.0\AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\d12fe871508e61c5299a8d00b41093f9\transformed\play-services-tasks-18.2.0\AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\e77bae82ffdb07c604ccc3d09da6ffdf\transformed\play-services-basement-18.4.0\AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\e77bae82ffdb07c604ccc3d09da6ffdf\transformed\play-services-basement-18.4.0\AndroidManifest.xml:3:5-44
+MERGED from [androidx.fragment:fragment:1.3.6] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\a0cdc77b06c89d3d90fcf853e0852c07\transformed\fragment-1.3.6\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.3.6] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\a0cdc77b06c89d3d90fcf853e0852c07\transformed\fragment-1.3.6\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.savedstate:savedstate-android:1.4.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\3b3e60758c316fb2624842ee818ee6fc\transformed\savedstate\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-android:1.4.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\3b3e60758c316fb2624842ee818ee6fc\transformed\savedstate\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core-ktx:1.18.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\aeecfff44d214db0d4fb7e7319adb5ff\transformed\core-ktx-1.18.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.18.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\aeecfff44d214db0d4fb7e7319adb5ff\transformed\core-ktx-1.18.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera.viewfinder:viewfinder-core:1.5.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\2f647511b3237b218556105d1bcee4ad\transformed\viewfinder-core-1.5.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera.viewfinder:viewfinder-core:1.5.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\2f647511b3237b218556105d1bcee4ad\transformed\viewfinder-core-1.5.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.window:window-core-android:1.5.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\0f51493d16eb5cad79b394ea0e9680b2\transformed\window-core\AndroidManifest.xml:5:5-44
+MERGED from [androidx.window:window-core-android:1.5.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\0f51493d16eb5cad79b394ea0e9680b2\transformed\window-core\AndroidManifest.xml:5:5-44
+MERGED from [androidx.window:window:1.5.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\afa6455a90624fa21aff87368e366ff0\transformed\window-1.5.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.window:window:1.5.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\afa6455a90624fa21aff87368e366ff0\transformed\window-1.5.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.autofill:autofill:1.0.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\646a9ebf0b6b0a9a86cda91fd178e198\transformed\autofill-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.autofill:autofill:1.0.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\646a9ebf0b6b0a9a86cda91fd178e198\transformed\autofill-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.transition:transition:1.6.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\72e7bf728a3cf28dbe47e24137992415\transformed\transition-1.6.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.transition:transition:1.6.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\72e7bf728a3cf28dbe47e24137992415\transformed\transition-1.6.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.graphics:graphics-path:1.0.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\06fd63bc5545731e3a23c396a100ae1e\transformed\graphics-path-1.0.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.graphics:graphics-path:1.0.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\06fd63bc5545731e3a23c396a100ae1e\transformed\graphics-path-1.0.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\930181b949a7d838583b845ba6d5c6cb\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\930181b949a7d838583b845ba6d5c6cb\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\44330dd1aeebcb533fb968f5780e16c2\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\44330dd1aeebcb533fb968f5780e16c2\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\5b07c8caf50c684bd72439e3965fadd1\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\5b07c8caf50c684bd72439e3965fadd1\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\56da37260ef4e7f82718d057b77b3013\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\56da37260ef4e7f82718d057b77b3013\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\f15df5d3e13d86d3e65ee924dd661ad1\transformed\drawerlayout-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\f15df5d3e13d86d3e65ee924dd661ad1\transformed\drawerlayout-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\214de1f31bf15cc83136ed5ed8bb41a5\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\214de1f31bf15cc83136ed5ed8bb41a5\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\597f539fb99bafa2eaf6a7e313d4c0c8\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\597f539fb99bafa2eaf6a7e313d4c0c8\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.0.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\5cd8a2d414df8322b3303d04f72cac27\transformed\customview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.0.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\5cd8a2d414df8322b3303d04f72cac27\transformed\customview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.18.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\e839f70a545829e8ff28e8e78ffea760\transformed\core-1.18.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.18.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\e839f70a545829e8ff28e8e78ffea760\transformed\core-1.18.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate-android:2.11.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\fc1ce7720e5fe0f999803854f88fe9a9\transformed\lifecycle-viewmodel-savedstate\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate-android:2.11.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\fc1ce7720e5fe0f999803854f88fe9a9\transformed\lifecycle-viewmodel-savedstate\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.11.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\64ac623d748cae74e752ab39b1d6c979\transformed\lifecycle-viewmodel-compose\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.11.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\64ac623d748cae74e752ab39b1d6c979\transformed\lifecycle-viewmodel-compose\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.11.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\c222b7beba88418b77aa6c1e688a1502\transformed\lifecycle-viewmodel-2.11.1\AndroidManifest.xml:4:5-43
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.11.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\c222b7beba88418b77aa6c1e688a1502\transformed\lifecycle-viewmodel-2.11.1\AndroidManifest.xml:4:5-43
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.11.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\e929a74b46b7d8b562be9d860b1f758c\transformed\lifecycle-viewmodel\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.11.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\e929a74b46b7d8b562be9d860b1f758c\transformed\lifecycle-viewmodel\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.11.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\e45a3fa3bd92e661bb579d4d324b29ae\transformed\lifecycle-viewmodel-ktx-2.11.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.11.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\e45a3fa3bd92e661bb579d4d324b29ae\transformed\lifecycle-viewmodel-ktx-2.11.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.11.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\5294daf10e44d8d0d7b126391c8a8f9a\transformed\lifecycle-livedata-core-2.11.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.11.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\5294daf10e44d8d0d7b126391c8a8f9a\transformed\lifecycle-livedata-core-2.11.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.11.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\cdcd1c85f074535cbb30d25d5310f109\transformed\lifecycle-livedata-2.11.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.11.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\cdcd1c85f074535cbb30d25d5310f109\transformed\lifecycle-livedata-2.11.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-navigation3-android:2.11.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\968870fa00646b1d1bd6528aea467671\transformed\lifecycle-viewmodel-navigation3\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-navigation3-android:2.11.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\968870fa00646b1d1bd6528aea467671\transformed\lifecycle-viewmodel-navigation3\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation3:navigation3-runtime-android:1.1.2] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\603d603d90dd9e59391b1d6cf4fe8d9d\transformed\navigation3-runtime\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation3:navigation3-runtime-android:1.1.2] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\603d603d90dd9e59391b1d6cf4fe8d9d\transformed\navigation3-runtime\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation3:navigation3-ui-android:1.1.2] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\a09cd242bc5ac307295f2e33f2f01657\transformed\navigation3-ui\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation3:navigation3-ui-android:1.1.2] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\a09cd242bc5ac307295f2e33f2f01657\transformed\navigation3-ui\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-extended-android:1.7.8] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\782161060a838f33bd79823b23878354\transformed\material-icons-extended-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-extended-android:1.7.8] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\782161060a838f33bd79823b23878354\transformed\material-icons-extended-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.8] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\652269f67f26ca4dbfbce21327b012ff\transformed\material-icons-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.8] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\652269f67f26ca4dbfbce21327b012ff\transformed\material-icons-core-release\AndroidManifest.xml:5:5-44
+MERGED from [com.google.accompanist:accompanist-drawablepainter:0.32.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\fc58b439ee6695bcc6b2c7dd39a1085d\transformed\accompanist-drawablepainter-0.32.0\AndroidManifest.xml:21:5-44
+MERGED from [com.google.accompanist:accompanist-drawablepainter:0.32.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\fc58b439ee6695bcc6b2c7dd39a1085d\transformed\accompanist-drawablepainter-0.32.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.compose.ui:ui-android:1.11.2] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\9bf33f148d6ae22636a7a98f9f5cfbc4\transformed\ui\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.11.2] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\9bf33f148d6ae22636a7a98f9f5cfbc4\transformed\ui\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-test-manifest:1.11.2] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\3eae77a90e7d13a490b84c339524b3ea\transformed\ui-test-manifest-1.11.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-test-manifest:1.11.2] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\3eae77a90e7d13a490b84c339524b3ea\transformed\ui-test-manifest-1.11.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.13.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\ffdf8c59ae752db81148f3d8dede4eb9\transformed\activity-1.13.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.13.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\ffdf8c59ae752db81148f3d8dede4eb9\transformed\activity-1.13.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity-compose:1.13.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\55015d795a41413db7a9c686612b9398\transformed\activity-compose-1.13.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-compose:1.13.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\55015d795a41413db7a9c686612b9398\transformed\activity-compose-1.13.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.room:room-runtime-android:2.8.4] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\01cd09f758c1042fce25618471e7cef6\transformed\room-runtime\AndroidManifest.xml:21:5-44
+MERGED from [androidx.room:room-runtime-android:2.8.4] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\01cd09f758c1042fce25618471e7cef6\transformed\room-runtime\AndroidManifest.xml:21:5-44
+MERGED from [androidx.room:room-ktx:2.8.4] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\afc85a2069e7228251a4862960143918\transformed\room-ktx-2.8.4\AndroidManifest.xml:20:5-44
+MERGED from [androidx.room:room-ktx:2.8.4] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\afc85a2069e7228251a4862960143918\transformed\room-ktx-2.8.4\AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-core-android:1.2.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\29de60c1e0112ec9c2ec91a975588923\transformed\datastore-core\AndroidManifest.xml:5:5-44
+MERGED from [androidx.datastore:datastore-core-android:1.2.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\29de60c1e0112ec9c2ec91a975588923\transformed\datastore-core\AndroidManifest.xml:5:5-44
+MERGED from [androidx.datastore:datastore-preferences-core-android:1.2.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\8c30a4d612a325a630b6b678d4921476\transformed\datastore-preferences-core\AndroidManifest.xml:5:5-44
+MERGED from [androidx.datastore:datastore-preferences-core-android:1.2.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\8c30a4d612a325a630b6b678d4921476\transformed\datastore-preferences-core\AndroidManifest.xml:5:5-44
+MERGED from [androidx.datastore:datastore-android:1.2.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\94a1a11c19a8cf9567c48f7a261976e7\transformed\datastore\AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-android:1.2.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\94a1a11c19a8cf9567c48f7a261976e7\transformed\datastore\AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-preferences-android:1.2.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\230dc42955f3321c0c793adabffd9170\transformed\datastore-preferences\AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-preferences-android:1.2.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\230dc42955f3321c0c793adabffd9170\transformed\datastore-preferences\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core-backported-fixes:1.0.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\6f8cff9a51b77fc94437eccc08c45404\transformed\core-backported-fixes-1.0.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-backported-fixes:1.0.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\6f8cff9a51b77fc94437eccc08c45404\transformed\core-backported-fixes-1.0.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.media3:media3-muxer:1.9.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\898963c2a1be4f009965de6c697eef6e\transformed\media3-muxer-1.9.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-muxer:1.9.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\898963c2a1be4f009965de6c697eef6e\transformed\media3-muxer-1.9.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-container:1.9.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\6aa0d5735ac1d8662d19fb13442bdf09\transformed\media3-container-1.9.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-container:1.9.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\6aa0d5735ac1d8662d19fb13442bdf09\transformed\media3-container-1.9.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-common:1.9.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\6d2b39c74bb75ff542232965f7052b70\transformed\media3-common-1.9.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-common:1.9.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\6d2b39c74bb75ff542232965f7052b70\transformed\media3-common-1.9.0\AndroidManifest.xml:20:5-44
+MERGED from [com.squareup.okhttp3:okhttp-android:5.3.2] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\64c6a16983e6065d6e70bf8a82481dfd\transformed\okhttp-release\AndroidManifest.xml:6:5-44
+MERGED from [com.squareup.okhttp3:okhttp-android:5.3.2] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\64c6a16983e6065d6e70bf8a82481dfd\transformed\okhttp-release\AndroidManifest.xml:6:5-44
+MERGED from [androidx.core:core-viewtree:1.0.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\1878e5d5964a650efb02b9c86dbeeabd\transformed\core-viewtree-1.0.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-viewtree:1.0.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\1878e5d5964a650efb02b9c86dbeeabd\transformed\core-viewtree-1.0.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera.featurecombinationquery:featurecombinationquery:1.6.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\ed500be5e9e0358c1bbf8707db5e94ad\transformed\featurecombinationquery-1.6.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera.featurecombinationquery:featurecombinationquery:1.6.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\ed500be5e9e0358c1bbf8707db5e94ad\transformed\featurecombinationquery-1.6.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\7ed3dde1ed133f2924980a764378ef46\transformed\profileinstaller-1.4.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\7ed3dde1ed133f2924980a764378ef46\transformed\profileinstaller-1.4.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.2.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\e9a48a35587f03161108da0892d03732\transformed\startup-runtime-1.2.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.2.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\e9a48a35587f03161108da0892d03732\transformed\startup-runtime-1.2.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.tracing:tracing-ktx:1.3.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\ec8d447a0b7cff7860b7fa5db36d8120\transformed\tracing-ktx-1.3.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.tracing:tracing-ktx:1.3.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\ec8d447a0b7cff7860b7fa5db36d8120\transformed\tracing-ktx-1.3.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.tracing:tracing-android:1.3.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\491bbe48882cc8456d81d718bab444e4\transformed\tracing\AndroidManifest.xml:20:5-44
+MERGED from [androidx.tracing:tracing-android:1.3.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\491bbe48882cc8456d81d718bab444e4\transformed\tracing\AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.5.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\cfb891cdfbd0a85bd51765c54fd21064\transformed\annotation-experimental-1.5.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.5.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\cfb891cdfbd0a85bd51765c54fd21064\transformed\annotation-experimental-1.5.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.exifinterface:exifinterface:1.4.2] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\cb752309e3ce8690718f5192a9422110\transformed\exifinterface-1.4.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.exifinterface:exifinterface:1.4.2] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\cb752309e3ce8690718f5192a9422110\transformed\exifinterface-1.4.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\a025ccca698823dc7d0effcd1e2dd682\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\a025ccca698823dc7d0effcd1e2dd682\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\5e48201f21ec582c6d5a62f39eb2dde1\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\5e48201f21ec582c6d5a62f39eb2dde1\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\81d16e8f9b277de28e6950fce200a758\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\81d16e8f9b277de28e6950fce200a758\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.sqlite:sqlite-framework-android:2.6.2] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\8511b39ce853a8b5d02b400cc364eaf3\transformed\sqlite-framework\AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-framework-android:2.6.2] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\8511b39ce853a8b5d02b400cc364eaf3\transformed\sqlite-framework\AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-android:2.6.2] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\f0c76d91b820c0bac61db43d3cd1c862\transformed\sqlite\AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-android:2.6.2] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\f0c76d91b820c0bac61db43d3cd1c862\transformed\sqlite\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\b156f660f02b6a3570d6df24de5f787c\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\b156f660f02b6a3570d6df24de5f787c\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\b6f5b2920f90eeec35fbd5e5b102af84\transformed\documentfile-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\b6f5b2920f90eeec35fbd5e5b102af84\transformed\documentfile-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\dfc8fa58ef17b7cff22443beac744466\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\dfc8fa58ef17b7cff22443beac744466\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\d483786aeebf46b2c12f1b66f524d731\transformed\print-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\d483786aeebf46b2c12f1b66f524d731\transformed\print-1.0.0\AndroidManifest.xml:20:5-44
+	android:targetSdkVersion
+		INJECTED from C:\Users\ERDEM EV\AndroidStudioProjects\TRKPTVPLAYER\app\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from C:\Users\ERDEM EV\AndroidStudioProjects\TRKPTVPLAYER\app\src\main\AndroidManifest.xml
+service#androidx.camera.core.impl.MetadataHolderService
+ADDED from [androidx.camera:camera-camera2:1.6.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\0afd20dfda702fba9548d5b7e66d9782\transformed\camera-camera2-1.6.1\AndroidManifest.xml:24:9-33:19
+MERGED from [androidx.camera:camera-core:1.6.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\a5c5a0d06e5b476c8b675e9250eb9eea\transformed\camera-core-1.6.1\AndroidManifest.xml:29:9-33:78
+MERGED from [androidx.camera:camera-core:1.6.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\a5c5a0d06e5b476c8b675e9250eb9eea\transformed\camera-core-1.6.1\AndroidManifest.xml:29:9-33:78
+	tools:node
+		ADDED from [androidx.camera:camera-camera2:1.6.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\0afd20dfda702fba9548d5b7e66d9782\transformed\camera-camera2-1.6.1\AndroidManifest.xml:29:13-31
+	android:enabled
+		ADDED from [androidx.camera:camera-camera2:1.6.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\0afd20dfda702fba9548d5b7e66d9782\transformed\camera-camera2-1.6.1\AndroidManifest.xml:26:13-36
+	android:exported
+		ADDED from [androidx.camera:camera-camera2:1.6.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\0afd20dfda702fba9548d5b7e66d9782\transformed\camera-camera2-1.6.1\AndroidManifest.xml:27:13-37
+	tools:ignore
+		ADDED from [androidx.camera:camera-camera2:1.6.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\0afd20dfda702fba9548d5b7e66d9782\transformed\camera-camera2-1.6.1\AndroidManifest.xml:28:13-75
+	android:name
+		ADDED from [androidx.camera:camera-camera2:1.6.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\0afd20dfda702fba9548d5b7e66d9782\transformed\camera-camera2-1.6.1\AndroidManifest.xml:25:13-75
+meta-data#androidx.camera.core.impl.MetadataHolderService.DEFAULT_CONFIG_PROVIDER
+ADDED from [androidx.camera:camera-camera2:1.6.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\0afd20dfda702fba9548d5b7e66d9782\transformed\camera-camera2-1.6.1\AndroidManifest.xml:30:13-32:89
+	android:value
+		ADDED from [androidx.camera:camera-camera2:1.6.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\0afd20dfda702fba9548d5b7e66d9782\transformed\camera-camera2-1.6.1\AndroidManifest.xml:32:17-86
+	android:name
+		ADDED from [androidx.camera:camera-camera2:1.6.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\0afd20dfda702fba9548d5b7e66d9782\transformed\camera-camera2-1.6.1\AndroidManifest.xml:31:17-103
+activity#androidx.compose.ui.tooling.PreviewActivity
+ADDED from [androidx.compose.ui:ui-tooling-android:1.11.2] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\464d55f43fd7a8dbc33dc5ecf0cb64bf\transformed\ui-tooling\AndroidManifest.xml:23:9-25:39
+	android:exported
+		ADDED from [androidx.compose.ui:ui-tooling-android:1.11.2] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\464d55f43fd7a8dbc33dc5ecf0cb64bf\transformed\ui-tooling\AndroidManifest.xml:25:13-36
+	android:name
+		ADDED from [androidx.compose.ui:ui-tooling-android:1.11.2] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\464d55f43fd7a8dbc33dc5ecf0cb64bf\transformed\ui-tooling\AndroidManifest.xml:24:13-71
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.4.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\2115fddd37b0d987bec3d67896594f21\transformed\emoji2-1.4.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.11.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\d2bd43d5d153badb8a770552bec07838\transformed\lifecycle-process-2.11.1\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.11.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\d2bd43d5d153badb8a770552bec07838\transformed\lifecycle-process-2.11.1\AndroidManifest.xml:24:9-32:20
+MERGED from [com.squareup.okhttp3:okhttp-android:5.3.2] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\64c6a16983e6065d6e70bf8a82481dfd\transformed\okhttp-release\AndroidManifest.xml:11:9-19:20
+MERGED from [com.squareup.okhttp3:okhttp-android:5.3.2] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\64c6a16983e6065d6e70bf8a82481dfd\transformed\okhttp-release\AndroidManifest.xml:11:9-19:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\7ed3dde1ed133f2924980a764378ef46\transformed\profileinstaller-1.4.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\7ed3dde1ed133f2924980a764378ef46\transformed\profileinstaller-1.4.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.2.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\e9a48a35587f03161108da0892d03732\transformed\startup-runtime-1.2.0\AndroidManifest.xml:24:9-28:34
+MERGED from [androidx.startup:startup-runtime:1.2.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\e9a48a35587f03161108da0892d03732\transformed\startup-runtime-1.2.0\AndroidManifest.xml:24:9-28:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.4.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\2115fddd37b0d987bec3d67896594f21\transformed\emoji2-1.4.0\AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.4.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\2115fddd37b0d987bec3d67896594f21\transformed\emoji2-1.4.0\AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.4.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\2115fddd37b0d987bec3d67896594f21\transformed\emoji2-1.4.0\AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.4.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\2115fddd37b0d987bec3d67896594f21\transformed\emoji2-1.4.0\AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.4.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\2115fddd37b0d987bec3d67896594f21\transformed\emoji2-1.4.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.4.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\2115fddd37b0d987bec3d67896594f21\transformed\emoji2-1.4.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.4.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\2115fddd37b0d987bec3d67896594f21\transformed\emoji2-1.4.0\AndroidManifest.xml:30:17-75
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.11.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\d2bd43d5d153badb8a770552bec07838\transformed\lifecycle-process-2.11.1\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.11.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\d2bd43d5d153badb8a770552bec07838\transformed\lifecycle-process-2.11.1\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.11.1] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\d2bd43d5d153badb8a770552bec07838\transformed\lifecycle-process-2.11.1\AndroidManifest.xml:30:17-78
+activity#com.google.android.gms.common.api.GoogleApiActivity
+ADDED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\49209a745ef4a6dd5501deef40c91c0e\transformed\play-services-base-18.5.0\AndroidManifest.xml:5:9-173
+	android:exported
+		ADDED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\49209a745ef4a6dd5501deef40c91c0e\transformed\play-services-base-18.5.0\AndroidManifest.xml:5:146-170
+	android:theme
+		ADDED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\49209a745ef4a6dd5501deef40c91c0e\transformed\play-services-base-18.5.0\AndroidManifest.xml:5:86-145
+	android:name
+		ADDED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\49209a745ef4a6dd5501deef40c91c0e\transformed\play-services-base-18.5.0\AndroidManifest.xml:5:19-85
+meta-data#com.google.android.gms.version
+ADDED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\e77bae82ffdb07c604ccc3d09da6ffdf\transformed\play-services-basement-18.4.0\AndroidManifest.xml:6:9-122
+	android:value
+		ADDED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\e77bae82ffdb07c604ccc3d09da6ffdf\transformed\play-services-basement-18.4.0\AndroidManifest.xml:6:66-119
+	android:name
+		ADDED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\e77bae82ffdb07c604ccc3d09da6ffdf\transformed\play-services-basement-18.4.0\AndroidManifest.xml:6:20-65
+uses-library#androidx.window.extensions
+ADDED from [androidx.window:window:1.5.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\afa6455a90624fa21aff87368e366ff0\transformed\window-1.5.0\AndroidManifest.xml:23:9-25:40
+	android:required
+		ADDED from [androidx.window:window:1.5.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\afa6455a90624fa21aff87368e366ff0\transformed\window-1.5.0\AndroidManifest.xml:25:13-37
+	android:name
+		ADDED from [androidx.window:window:1.5.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\afa6455a90624fa21aff87368e366ff0\transformed\window-1.5.0\AndroidManifest.xml:24:13-54
+uses-library#androidx.window.sidecar
+ADDED from [androidx.window:window:1.5.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\afa6455a90624fa21aff87368e366ff0\transformed\window-1.5.0\AndroidManifest.xml:26:9-28:40
+	android:required
+		ADDED from [androidx.window:window:1.5.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\afa6455a90624fa21aff87368e366ff0\transformed\window-1.5.0\AndroidManifest.xml:28:13-37
+	android:name
+		ADDED from [androidx.window:window:1.5.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\afa6455a90624fa21aff87368e366ff0\transformed\window-1.5.0\AndroidManifest.xml:27:13-51
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.18.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\e839f70a545829e8ff28e8e78ffea760\transformed\core-1.18.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.18.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\e839f70a545829e8ff28e8e78ffea760\transformed\core-1.18.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.18.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\e839f70a545829e8ff28e8e78ffea760\transformed\core-1.18.0\AndroidManifest.xml:23:9-81
+permission#com.example.trkptvplayer.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.18.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\e839f70a545829e8ff28e8e78ffea760\transformed\core-1.18.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.18.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\e839f70a545829e8ff28e8e78ffea760\transformed\core-1.18.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.18.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\e839f70a545829e8ff28e8e78ffea760\transformed\core-1.18.0\AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.18.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\e839f70a545829e8ff28e8e78ffea760\transformed\core-1.18.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.18.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\e839f70a545829e8ff28e8e78ffea760\transformed\core-1.18.0\AndroidManifest.xml:26:22-94
+uses-permission#com.example.trkptvplayer.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.18.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\e839f70a545829e8ff28e8e78ffea760\transformed\core-1.18.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.18.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\e839f70a545829e8ff28e8e78ffea760\transformed\core-1.18.0\AndroidManifest.xml:26:22-94
+activity#androidx.activity.ComponentActivity
+ADDED from [androidx.compose.ui:ui-test-manifest:1.11.2] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\3eae77a90e7d13a490b84c339524b3ea\transformed\ui-test-manifest-1.11.2\AndroidManifest.xml:23:9-26:79
+	android:exported
+		ADDED from [androidx.compose.ui:ui-test-manifest:1.11.2] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\3eae77a90e7d13a490b84c339524b3ea\transformed\ui-test-manifest-1.11.2\AndroidManifest.xml:25:13-36
+	android:theme
+		ADDED from [androidx.compose.ui:ui-test-manifest:1.11.2] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\3eae77a90e7d13a490b84c339524b3ea\transformed\ui-test-manifest-1.11.2\AndroidManifest.xml:26:13-76
+	android:name
+		ADDED from [androidx.compose.ui:ui-test-manifest:1.11.2] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\3eae77a90e7d13a490b84c339524b3ea\transformed\ui-test-manifest-1.11.2\AndroidManifest.xml:24:13-63
+service#androidx.room.MultiInstanceInvalidationService
+ADDED from [androidx.room:room-runtime-android:2.8.4] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\01cd09f758c1042fce25618471e7cef6\transformed\room-runtime\AndroidManifest.xml:24:9-28:63
+	android:exported
+		ADDED from [androidx.room:room-runtime-android:2.8.4] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\01cd09f758c1042fce25618471e7cef6\transformed\room-runtime\AndroidManifest.xml:27:13-37
+	tools:ignore
+		ADDED from [androidx.room:room-runtime-android:2.8.4] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\01cd09f758c1042fce25618471e7cef6\transformed\room-runtime\AndroidManifest.xml:28:13-60
+	android:directBootAware
+		ADDED from [androidx.room:room-runtime-android:2.8.4] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\01cd09f758c1042fce25618471e7cef6\transformed\room-runtime\AndroidManifest.xml:26:13-43
+	android:name
+		ADDED from [androidx.room:room-runtime-android:2.8.4] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\01cd09f758c1042fce25618471e7cef6\transformed\room-runtime\AndroidManifest.xml:25:13-74
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from [androidx.media3:media3-common:1.9.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\6d2b39c74bb75ff542232965f7052b70\transformed\media3-common-1.9.0\AndroidManifest.xml:22:5-79
+	android:name
+		ADDED from [androidx.media3:media3-common:1.9.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\6d2b39c74bb75ff542232965f7052b70\transformed\media3-common-1.9.0\AndroidManifest.xml:22:22-76
+meta-data#okhttp3.internal.platform.PlatformInitializer
+ADDED from [com.squareup.okhttp3:okhttp-android:5.3.2] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\64c6a16983e6065d6e70bf8a82481dfd\transformed\okhttp-release\AndroidManifest.xml:16:13-18:52
+	android:value
+		ADDED from [com.squareup.okhttp3:okhttp-android:5.3.2] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\64c6a16983e6065d6e70bf8a82481dfd\transformed\okhttp-release\AndroidManifest.xml:18:17-49
+	android:name
+		ADDED from [com.squareup.okhttp3:okhttp-android:5.3.2] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\64c6a16983e6065d6e70bf8a82481dfd\transformed\okhttp-release\AndroidManifest.xml:17:17-77
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\7ed3dde1ed133f2924980a764378ef46\transformed\profileinstaller-1.4.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\7ed3dde1ed133f2924980a764378ef46\transformed\profileinstaller-1.4.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\7ed3dde1ed133f2924980a764378ef46\transformed\profileinstaller-1.4.0\AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\7ed3dde1ed133f2924980a764378ef46\transformed\profileinstaller-1.4.0\AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\7ed3dde1ed133f2924980a764378ef46\transformed\profileinstaller-1.4.0\AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\7ed3dde1ed133f2924980a764378ef46\transformed\profileinstaller-1.4.0\AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\7ed3dde1ed133f2924980a764378ef46\transformed\profileinstaller-1.4.0\AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\7ed3dde1ed133f2924980a764378ef46\transformed\profileinstaller-1.4.0\AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\7ed3dde1ed133f2924980a764378ef46\transformed\profileinstaller-1.4.0\AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\7ed3dde1ed133f2924980a764378ef46\transformed\profileinstaller-1.4.0\AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\7ed3dde1ed133f2924980a764378ef46\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\7ed3dde1ed133f2924980a764378ef46\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\7ed3dde1ed133f2924980a764378ef46\transformed\profileinstaller-1.4.0\AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\7ed3dde1ed133f2924980a764378ef46\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\7ed3dde1ed133f2924980a764378ef46\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\7ed3dde1ed133f2924980a764378ef46\transformed\profileinstaller-1.4.0\AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\7ed3dde1ed133f2924980a764378ef46\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\7ed3dde1ed133f2924980a764378ef46\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\7ed3dde1ed133f2924980a764378ef46\transformed\profileinstaller-1.4.0\AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\7ed3dde1ed133f2924980a764378ef46\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ERDEM EV\.gradle\caches\9.6.0\transforms\7ed3dde1ed133f2924980a764378ef46\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:25-92

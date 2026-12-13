@@ -2,7 +2,6 @@ name: Türkiye IPTV ve EPG Güncelleyici
 
 on:
   schedule:
-    # Her 6 saatte bir otomatik çalışır
     - cron: '15 */6 * * *'
   workflow_dispatch:
   push:
@@ -64,7 +63,7 @@ jobs:
 
       - name: EPG (Yayın Akışı) rehberini güncelle
         run: |
-          curl -sL "https://epgshare01.online" -o public/guide.xml.gz
+          curl -sL "https://epgshare01.online" -o public/guide.xml.gz || curl -sL "https://iptv-org.github.io/epg/guides/tr.xml" -o public/guide.xml.gz
           if [ -f public/guide.xml.gz ]; then gunzip -f public/guide.xml.gz; fi
 
       - name: Değişiklikleri kontrol et ve depoya kaydet
