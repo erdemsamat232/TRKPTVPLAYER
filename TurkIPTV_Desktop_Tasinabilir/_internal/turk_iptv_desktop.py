@@ -261,9 +261,10 @@ class Api:
             data = json.loads(decode_bytes(fetch_bytes(GITHUB_UPDATE_URL, timeout=6)))
         except Exception as e:
             return {"success": False, "message": f"❌ Güncelleme bilgisi alınamadı: {e}"}
+        ver = data.get('version') or data.get('tag_name') or '?'
         return {"success": True,
                 "message": f"ℹ️ Depodaki son sürüm: {data.get('name', 'Türk IPTV Desktop')} "
-                           f"({data.get('tag_name', '?')}) · Yüklü sürüm: v{APP_VERSION}"}
+                           f"(v{ver}) · Yüklü sürüm: v{APP_VERSION}"}
 
     # -- ebeveyn kilidi ----------------------------------------------------
     def verify_pin(self, pin):
