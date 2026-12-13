@@ -1,0 +1,79 @@
+name: Türkiye IPTV and EPG Updater
+
+on:
+  schedule:
+    - cron: '15 */6 * * *'
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+      - master
+    paths:
+      - 'packages/**'
+      - 'ozel-kanallar.m3u'
+      - '.github/workflows/update-iptv.yml'
+
+permissions:
+  contents: write
+
+jobs:
+  update-playlist-and-epg:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Install Python and yt-dlp
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y python3-pip
+          pip3 install -U yt-dlp
+
+      - name: Create temporary YouTube cookies file
+        env:
+          YT_COOKIES: ${{ secrets.YT_COOKIES }}
+        run: |
+          if [ -n "$YT_COOKIES" ]; then
+            echo "$YT_COOKIES" > cookies.txt
+            echo "YouTube cookies file created."
+          else
+            echo "YT_COOKIES not defined, continuing without cookies."
+          fi
+
+      - name: Generate Turkey IPTV Playlist
+        env:
+          SOURCE_URL: "https://iptv-org.github.io/iptv/countries/tr.m3u"
+          CUSTOM_M3U_PATH: "./ozel-kanallar.m3u"
+          YT_COOKIES_PATH: "./cookies.txt"
+          USER_AGENT: "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+          REMOVE_NOT_WORKING: "1"
+        run: |
+          mkdir -p public
+          node packages/playlist/generate-playlist.js ./public
+
+      - name: Cleanup temporary cookies file
+        if: always()
+        run: rm -f cookies.txt
+
+      - name: Update EPG guide
+        run: |
+          curl -sL "https://iptv-org.github.io/epg/guides/tr.xml" -o public/guide.xml.gz || curl -sL "https://epgshare01.online/epgshare01/epg_files/tr.xml.gz" -o public/guide.xml.gz
+          if [ -f public/guide.xml.gz ]; then gunzip -f public/guide.xml.gz; fi
+
+      - name: Commit and push changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/
+          if git diff --staged --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "Auto-update: IPTV playlist and EPG guide"
+            git push
+          fi
