@@ -1,7 +1,8 @@
-name: Türkiye IPTV and EPG Updater
+name: Türkiye IPTV ve EPG Güncelleyici
 
 on:
   schedule:
+    # Her 6 saatte bir otomatik çalışır
     - cron: '15 */6 * * *'
   workflow_dispatch:
   push:
@@ -21,32 +22,32 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Checkout repository
+      - name: Depoyu indir (Checkout)
         uses: actions/checkout@v4
 
-      - name: Setup Node.js
+      - name: Node.js kurulumu
         uses: actions/setup-node@v4
         with:
           node-version: '22'
 
-      - name: Install Python and yt-dlp
+      - name: Python ve yt-dlp kurulumu
         run: |
           sudo apt-get update
           sudo apt-get install -y python3-pip
           pip3 install -U yt-dlp
 
-      - name: Create temporary YouTube cookies file
+      - name: YouTube çerez dosyasını geçici olarak oluştur
         env:
           YT_COOKIES: ${{ secrets.YT_COOKIES }}
         run: |
           if [ -n "$YT_COOKIES" ]; then
             echo "$YT_COOKIES" > cookies.txt
-            echo "YouTube cookies file created."
+            echo "YouTube çerez dosyası oluşturuldu."
           else
-            echo "YT_COOKIES not defined, continuing without cookies."
+            echo "YT_COOKIES tanımlanmamış, çerezsiz devam ediliyor."
           fi
 
-      - name: Generate Turkey IPTV Playlist
+      - name: Türkiye IPTV listesini oluştur
         env:
           SOURCE_URL: "https://iptv-org.github.io/iptv/countries/tr.m3u"
           CUSTOM_M3U_PATH: "./ozel-kanallar.m3u"
@@ -57,23 +58,23 @@ jobs:
           mkdir -p public
           node packages/playlist/generate-playlist.js ./public
 
-      - name: Cleanup temporary cookies file
+      - name: Geçici çerez dosyasını temizle
         if: always()
         run: rm -f cookies.txt
 
-      - name: Update EPG guide
+      - name: EPG (Yayın Akışı) rehberini güncelle
         run: |
-          curl -sL "https://iptv-org.github.io/epg/guides/tr.xml" -o public/guide.xml.gz || curl -sL "https://epgshare01.online/epgshare01/epg_files/tr.xml.gz" -o public/guide.xml.gz
+          curl -sL "https://epgshare01.online" -o public/guide.xml.gz
           if [ -f public/guide.xml.gz ]; then gunzip -f public/guide.xml.gz; fi
 
-      - name: Commit and push changes
+      - name: Değişiklikleri kontrol et ve depoya kaydet
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add public/
           if git diff --staged --quiet; then
-            echo "No changes to commit."
+            echo "Değişiklik yok, commit atlanıyor."
           else
-            git commit -m "Auto-update: IPTV playlist and EPG guide"
+            git commit -m "Otomatik güncelleme: IPTV listesi ve EPG rehberi"
             git push
           fi
