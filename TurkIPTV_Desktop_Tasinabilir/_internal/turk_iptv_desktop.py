@@ -290,7 +290,32 @@ class Api:
             print("Tam ekran hatası:", e)
 
 
+def check_startup_update():
+    try:
+        data = json.loads(decode_bytes(fetch_bytes(GITHUB_UPDATE_URL, timeout=5)))
+        remote_version = data.get("version", APP_VERSION)
+        if remote_version != APP_VERSION:
+            import tkinter as tk
+            from tkinter import messagebox
+            root = tk.Tk()
+            root.withdraw()
+            answer = messagebox.askyesno(
+                "Güncelleme Mevcut",
+                f"Türk IPTV Desktop için yeni bir güncelleme mevcut (v{remote_version}).\n\nŞimdi güncellemek istiyor musunuz?\n\n('Hayır' seçilirse uygulama kapatılacaktır.)"
+            )
+            root.destroy()
+            if answer:
+                import webbrowser
+                webbrowser.open(data.get("download_url", "https://github.com/erdemsamat232/Turk_IPTV_Desktop_v8"))
+                sys.exit(0)
+            else:
+                sys.exit(0)
+    except Exception as e:
+        print("Açılış güncelleme kontrolü hatası:", e)
+
+
 def main():
+    check_startup_update()
     if not is_disclaimer_accepted():
         if not show_first_run_disclaimer():
             cleanup_unaccepted_data()

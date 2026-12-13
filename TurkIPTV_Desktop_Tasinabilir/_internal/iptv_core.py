@@ -19,11 +19,11 @@ import urllib.request
 from datetime import datetime
 
 APP_NAME = "TurkIPDesktop"
-APP_VERSION = "2.1"
+APP_VERSION = "2.2"
 MAX_DOWNLOAD = 25 * 1024 * 1024
 USER_AGENT = "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
-GITHUB_PLAYLIST_URL = "https://onureroz.com/indirmeler/turk/all.m3u"
-GITHUB_UPDATE_URL = "https://raw.githubusercontent.com/samatevim-izmir/t-rktv-ncelleme/main/update_info.json"
+GITHUB_PLAYLIST_URL = "https://raw.githubusercontent.com/erdemsamat232/Turk_IPTV_Desktop_v8/master/public/tr.m3u"
+GITHUB_UPDATE_URL = "https://raw.githubusercontent.com/erdemsamat232/Turk_IPTV_Desktop_v8/master/version.json"
 DEFAULT_CATEGORY = "Diğer"
 
 # Her istekte değişen (token/oturum) parametreler: kanal kimliğine katılmaz.
