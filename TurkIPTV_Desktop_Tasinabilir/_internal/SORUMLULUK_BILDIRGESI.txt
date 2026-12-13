@@ -1,0 +1,43 @@
+TÜRK IPTV DESKTOP - SORUMLULUK BİLDİRGESİ VE YASAL UYARI
+=================================================================
+
+Lütfen uygulamayı kurmadan ve kullanmadan önce aşağıdaki koşulları dikkatle okuyunuz:
+
+1. UYGULAMANIN NİTELİĞİ
+Türk IPTV Desktop, yalnızca kullanıcının kendi sağladığı M3U/M3U8 oynatma listelerini,
+bağlantıları veya medya dosyalarını oynatmaya yarayan bağımsız bir masaüstü medya
+oynatıcı yazılımıdır. Yazılımın kendisi herhangi bir televizyon yayını, film, dizi,
+radyo kanalı, içerik akışı veya yayın bağlantısı barındırmaz, sunmaz, dağıtmaz ve
+aracılık etmez.
+
+2. YASAL VE CEZAİ SORUMLULUK
+Bu uygulama vasıtasıyla;
+- Telif hakkı koruması altındaki içeriklerin hak sahibinin izni olmaksızın izlenmesi,
+- Şifreli, abonelik gerektiren veya ücretli yayınların yetkisiz/yasal olmayan
+  yollarla açılması, izlenmesi veya paylaşılması,
+- Türkiye Cumhuriyeti kanunlarına (5846 sayılı Fikir ve Sanat Eserleri Kanunu,
+  5651 sayılı Kanun vb.) veya kullanıcının bulunduğu ülkenin yürürlükteki
+  mevzuatına aykırı yayınlara erişilmesi
+
+durumunda doğabilecek tüm hukuki, cezai, idari ve mali sorumluluklar MÜNHASIRAN
+KULLANICIYA AİTTİR.
+
+3. ÜÇÜNCÜ TARAF KAYNAKLAR VE BAĞLANTILAR
+Kullanıcının uygulamaya eklediği harici M3U/Nuvio listeleri, URL'ler veya
+onarıcı/katalog kaynakları üzerinde yazılım geliştiricisinin hiçbir kontrolü,
+denetimi veya onay sorumluluğu bulunmamaktadır. Bu kaynakların yasallığından,
+içeriğinden ve erişilebilirliğinden yalnızca ilgili kaynağı ekleyen kullanıcı
+sorumludur.
+
+4. GARANTİ REDDİ VE LİSANS
+Bu yazılım uluslararası geçerliliğe sahip ücretsiz açık kaynak MIT Lisansı
+kapsamında "OLDUĞU GİBİ" (AS-IS) sunulmaktadır. Geliştirici (ERDEM EV),
+yazılımın kullanımından veya kötüye kullanımından doğabilecek doğrudan ya da
+dolaylı hiçbir zarar veya hukuki uyuşmazlıktan sorumlu tutulamaz.
+
+5. KABUL VE RED
+- "Kabul Ediyorum" seçeneğini işaretleyip onayladığınızda yukarıdaki tüm şartları
+  okuduğunuzu, anladığınızı ve yasal sorumluluğun tamamen tarafınıza ait olduğunu
+  kabul etmiş sayılırsınız.
+- "Reddediyorum" seçeneğini seçtiğinizde kurulum derhal sonlandırılır, kurulum
+  ekranı kapatılır ve kurulum dosyaları sistemden kaldırılır.
