@@ -372,7 +372,7 @@ def public_channel(ch):
 BOOL_OPTIONS = ("auto_heal", "auto_transcode", "use_default_sources", "auto_update", "timeshift")
 AUTO_UPDATE_DAYS = 7
 DEFAULT_PLAYLIST = "default_playlist.m3u"   # uygulamayla gelen liste; dosya yoksa uygulama boş açılır
-DEFAULT_PLAYLIST_VERSION = 3                 # değiştirirsen bu sayıyı artır: kütüphane bir kez sıfırlanır (yedeği alınır)
+DEFAULT_PLAYLIST_VERSION = 4                 # değiştirirsen bu sayıyı artır: kütüphane bir kez sıfırlanır (yedeği alınır)
 
 
 # --------------------------------------------------------------------------
