@@ -19,7 +19,7 @@ import urllib.request
 from datetime import datetime
 
 APP_NAME = "TurkIPDesktop"
-APP_VERSION = "2.2"
+APP_VERSION = "2.1"
 MAX_DOWNLOAD = 25 * 1024 * 1024
 USER_AGENT = "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
 GITHUB_PLAYLIST_URL = "https://raw.githubusercontent.com/erdemsamat232/Turk_IPTV_Desktop_v8/master/public/tr.m3u"
