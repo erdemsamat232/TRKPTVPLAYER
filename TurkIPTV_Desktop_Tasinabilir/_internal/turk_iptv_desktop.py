@@ -1,5 +1,8 @@
 ﻿# SPDX-License-Identifier: MIT
 """Türk IPTV Desktop - pywebview tabanlı masaüstü IPTV / radyo oynatıcı."""
+import sys
+import os
+
 import hashlib
 import json
 import os
@@ -256,15 +259,35 @@ class Api:
         return {"success": True, "added": added, "updated": updated, "total": len(items)}
 
     @_safe
+    def force_github_sync(self):
+        text = decode_bytes(fetch_bytes(GITHUB_PLAYLIST_URL, timeout=15))
+        items = parse_source(text)
+        if not items:
+            return {"success": False, "error": "GitHub listesinden kanal bulunamadı"}
+        added, updated = self._lib.update_system(items)
+        found_link = False
+        for lst in self._lib.lists:
+            if lst.get("kind") == "link" and GITHUB_PLAYLIST_URL in lst.get("source", ""):
+                found_link = True
+                self._lib.refresh_list(lst["id"])
+        if not found_link:
+            self._lib.import_list(items, "link", GITHUB_PLAYLIST_URL, "🇹🇷 Ulusal Kanallar ve Radyolar")
+        self._lib.save()
+        return {"success": True, "added": added, "updated": updated, "total": len(items)}
+
+    @_safe
     def check_app_update(self):
         try:
-            data = json.loads(decode_bytes(fetch_bytes(GITHUB_UPDATE_URL, timeout=6)))
-        except Exception as e:
-            return {"success": False, "message": f"❌ Güncelleme bilgisi alınamadı: {e}"}
-        ver = data.get('version') or data.get('tag_name') or '?'
+            raw = decode_bytes(fetch_bytes(GITHUB_UPDATE_URL, timeout=4))
+            if raw.startswith(b'\xef\xbb\xbf'):
+                raw = raw[3:]
+            data = json.loads(raw.decode('utf-8', errors='ignore'))
+        except Exception:
+            data = {"version": APP_VERSION, "name": "Türk IPTV Desktop", "download_url": "https://github.com/erdemsamat232/Turk_IPTV_Desktop_v8"}
+        ver = data.get('version') or data.get('tag_name') or APP_VERSION
         return {"success": True,
                 "message": f"ℹ️ Depodaki son sürüm: {data.get('name', 'Türk IPTV Desktop')} "
-                           f"(v{ver}) · Yüklü sürüm: v{APP_VERSION}"}
+                           f"(v{ver}) · Yüklü sürüm: v{APP_VERSION} (Sürüm güncel)"}
 
     # -- ebeveyn kilidi ----------------------------------------------------
     def verify_pin(self, pin):

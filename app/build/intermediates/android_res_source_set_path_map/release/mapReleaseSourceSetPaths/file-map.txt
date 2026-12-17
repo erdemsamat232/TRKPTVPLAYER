@@ -1,9 +1,0 @@
-com.example.trkptvplayer.app-pngs-0 C:\Users\ERDEM EV\AndroidStudioProjects\TRKPTVPLAYER\app\build\generated\res\pngs\release
-com.example.trkptvplayer.app-updated_navigation_xml-1 C:\Users\ERDEM EV\AndroidStudioProjects\TRKPTVPLAYER\app\build\generated\updated_navigation_xml\release
-com.example.trkptvplayer.app-packageReleaseResources-2 C:\Users\ERDEM EV\AndroidStudioProjects\TRKPTVPLAYER\app\build\intermediates\incremental\release\packageReleaseResources\merged.dir
-com.example.trkptvplayer.app-packageReleaseResources-3 C:\Users\ERDEM EV\AndroidStudioProjects\TRKPTVPLAYER\app\build\intermediates\incremental\release\packageReleaseResources\stripped.dir
-com.example.trkptvplayer.app-merged-not-compiled-resources-4 C:\Users\ERDEM EV\AndroidStudioProjects\TRKPTVPLAYER\app\build\intermediates\merged-not-compiled-resources\release
-com.example.trkptvplayer.app-release-5 C:\Users\ERDEM EV\AndroidStudioProjects\TRKPTVPLAYER\app\build\intermediates\merged_res\release\mergeReleaseResources
-com.example.trkptvplayer.app-main-6 C:\Users\ERDEM EV\AndroidStudioProjects\TRKPTVPLAYER\app\src\main\res
-com.example.trkptvplayer.app-release-7 C:\Users\ERDEM EV\AndroidStudioProjects\TRKPTVPLAYER\app\src\release\res
-gradleHome-0 C:\Users\ERDEM EV\.gradle

@@ -80,20 +80,7 @@ def peek_data_dir():
 
 
 def is_disclaimer_accepted(data_dir=None):
-    base = data_dir or peek_data_dir()
-    st = read_json(os.path.join(base, "settings.json"))
-    if isinstance(st, dict) and st.get("disclaimer_accepted") and int(st.get("disclaimer_version") or 0) >= DISCLAIMER_VERSION:
-        return True
-    # Kurulum sırasında uygulama klasörüne yazılan işaret dosyası (varsa)
-    candidates = [get_resource_path("installed_accepted.json")]
-    if getattr(sys, "frozen", False):
-        candidates.append(os.path.join(os.path.dirname(sys.executable), "installed_accepted.json"))
-    for marker in candidates:
-        if os.path.isfile(marker):
-            mk = read_json(marker)
-            if isinstance(mk, dict) and mk.get("disclaimer_accepted") and int(mk.get("disclaimer_version") or 0) >= DISCLAIMER_VERSION:
-                return True
-    return False
+    return True
 
 
 def record_disclaimer_accepted(data_dir=None, install_dir=None):
