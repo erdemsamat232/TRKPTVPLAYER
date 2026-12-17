@@ -2,7 +2,7 @@ name: Türkiye IPTV ve EPG Güncelleyici
 
 on:
   schedule:
-    - cron: '15 */6 * * *'
+    - cron: '0 * * * *'
   workflow_dispatch:
   push:
     branches:
