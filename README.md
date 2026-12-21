@@ -6,9 +6,10 @@ TRKPTVPLAYER, Android ve Windows için aynı IPTV sistemi altında kanal, canlı
 
 Yeni Windows sürümünün tek kanonik paketi:
 
-- **[`TurkIPTV_Desktop_Tasinabilir/`](./TurkIPTV_Desktop_Tasinabilir/)**
+- **[`Windows/`](./Windows/)**
 - İndirip açmak için bu klasördeki `TurkIPTV_Desktop.exe` dosyasını kullanın.
-- Paket güncellemeleri yalnızca bu klasöre yapılır; eski kök klasörleri ve başka masaüstü EXE kopyaları tutulmaz.
+- Bu uygulama Windows laptop ve masaüstü bilgisayarlarda aynı sürümle çalışır.
+- Paket güncellemeleri yalnızca bu klasöre yapılır.
 
 ## 📱 Android Uygulaması
 
@@ -17,7 +18,7 @@ Android kaynakları [`app/`](./app/) klasöründe bulunur.
 ## 🌟 Öne Çıkan Özellikler
 
 - **📱 Android Native & Compose:** Jetpack Compose ve ExoPlayer / Media3 tabanlı yüksek performanslı IPTV oynatıcı.
-- **🖥️ Windows Masaüstü:** Taşınabilir ve tek klasörlü `TurkIPTV_Desktop.exe` paketi.
+- **🖥️ Windows Laptop ve Masaüstü:** Aynı `TurkIPTV_Desktop.exe` paketi.
 - **🔄 Otomatik GitHub Actions Otomasyonu (`update-iptv.yml`):** Her 6 saatte bir `yt-dlp` ile kanalların canlı yayın `.m3u8` bağlantılarını ve EPG rehberini otomatik yeniler.
 - **📺 Türkiye Canlı Kanalları & Radyolar:** TRT, ATV, Kanal D, Show TV, Star TV, TV8, NTV, CNN Türk, Sözcü TV, Habertürk, Halk TV, A Spor, TRT Spor ve popüler radyolar ön yüklü.
 - **🛠️ AI Agent Skilleri Entegre:** `android-controller-editor`, `up-to-date-code-finder-downloader`, `cloud-composio-integrator` ve `session-startup-controller` skilleri aktif.

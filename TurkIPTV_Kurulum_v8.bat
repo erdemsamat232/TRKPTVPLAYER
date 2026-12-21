@@ -121,7 +121,7 @@ $btnInstall.Add_Click({
     $lblStatus.ForeColor = [System.Drawing.ColorTranslator]::FromHtml("#a855f7")
     $form.Refresh()
     
-    $src = "C:\Users\ERDEM EV\Desktop\update\Turk_IPTV_Desktop_v8\TurkIPTV_Desktop_Tasinabilir"
+    $src = "C:\Users\ERDEM EV\Desktop\update\Turk_IPTV_Desktop_v8\Windows"
     
     Stop-Process -Name "TurkIPTV_Desktop", "ffmpeg" -Force -ErrorAction SilentlyContinue
     

@@ -211,6 +211,8 @@
   #resumeNote .btn { padding: 4px 12px; font-size: 12px; }
   #epgBox { position: absolute; left: 24px; bottom: 24px; background: rgba(20,20,30,.85); border: 1px solid var(--accent); border-radius: 12px; padding: 10px 16px; font-size: 13px; z-index: 6; backdrop-filter: blur(6px); max-width: 350px; display: none; text-shadow: 0 1px 4px #000; }
   #player.controls-on #epgBox { display: block; }
+  #playerSubBox { position: absolute; left: 50%; bottom: 85px; transform: translateX(-50%); background: rgba(0,0,0,0.88); color: #facc15; border: 1px solid rgba(250,204,21,0.5); padding: 10px 24px; border-radius: 10px; font-size: 18px; font-weight: 600; text-align: center; max-width: 85%; z-index: 100; text-shadow: 0 2px 4px rgba(0,0,0,0.95); display: none; pointer-events: none; }
+  #player.controls-on #playerSubBox { display: block; }
   #epgBox b { color: var(--accent); display: block; margin-bottom: 2px; }
   #epgBox span { color: #ccc; font-size: 11px; }
 </style>
@@ -227,7 +229,7 @@
 
 <header>
   <button class="btn" id="hdrBack" title="Ana sayfa (Esc)">‹ Listeler</button>
-  <div class="logo"><img src="icon.jpg" alt="">Türk IPTV</div>
+  <div class="logo"><img src="icon.jpg" alt="">Türk IPTV <small style="color:var(--muted);font-size:11px;margin-left:6px">v2.2</small></div>
   <div class="spacer"></div>
   <button class="btn" id="openSettings">⚙️ Ayarlar</button>
 </header>
@@ -241,7 +243,7 @@
     <b id="tbName"></b>
     <input class="search" id="viewSearch" placeholder="Kanal ara…" aria-label="Kanal ara">
     <button class="btn" id="editBtn" title="Kanalların sırasını değiştir">↕ Sırala</button>
-    <button class="btn" id="checkListBtn" title="Pasif linkleri bulur, çalışan yenisini arayıp değiştirir">🩺 Kontrol et &amp; onar</button>
+    <button class="btn" id="checkListBtn" title="Yüklü tüm listelerdeki kanalları kontrol eder; pasif linkleri bulup onarır">🩺 Tüm listelerde kontrol et &amp; onar</button>
     <button class="btn danger" id="stopRepairBtn" hidden>■ Durdur</button>
     <div class="progress" id="repairBar" hidden><i></i></div>
     <span class="status" id="repairMsg" role="status"></span>
@@ -253,6 +255,7 @@
 <!-- Oynatıcı -->
 <div id="player" hidden>
   <div id="epgBox"><b id="epgTitle">Program Rehberi (EPG)</b><span id="epgNow">Yayın akışı yükleniyor...</span></div>
+  <div id="playerSubBox" hidden>AI Çevirmen Başlatılıyor...</div>
   <video id="radioBg" src="assets/radio_bg.mp4" muted loop playsinline preload="auto"></video>
   <video id="video" playsinline></video>
   <div id="status"></div>
@@ -263,6 +266,8 @@
       </button>
       <div class="ttl"><h3 id="pTitle"></h3><span id="pCat"></span></div>
       <div class="grow">
+        <button class="ctl small" id="audioTrackBtn" aria-label="Ses / Dublaj seçimi" title="Ses / Dublaj (Birden fazla ses varsa)" hidden>🗣</button>
+        <button class="ctl small" id="subTrackBtn" aria-label="Altyazı seçimi" title="Altyazı (Birden fazla altyazı varsa)" hidden>💬</button>
         <button class="ctl small" id="favBtn" aria-label="Favorilere ekle" title="Favorilere ekle / çıkar">♡</button>
         <button class="ctl small" id="tcBtn" aria-label="Codec dönüştürme" title="Codec dönüştürme (ses/görüntü sorunlarında dene)">🎞</button>
       </div>
@@ -285,7 +290,7 @@
     <div class="pin-box">
       <h3>🔒 Ebeveyn Korumalı Kanal</h3>
       <p>Bu kanal kilitli. 4 haneli PIN'i girin:</p>
-      <input type="password" id="pinInput" class="pin-input" maxlength="4" inputmode="numeric" placeholder="••••" autocomplete="off">
+      <input type="password" id="pinInput" class="pin-input" maxlength="4" inputmode="numeric" placeholder="••••" autocomplete="off" aria-label="Ebeveyn PIN kodu">
       <div id="pinError"></div>
       <div class="row"><button class="btn" id="pinCancel">İptal</button><button class="btn primary" id="pinOk">Kilidi aç</button></div>
     </div>
@@ -309,24 +314,30 @@
     <div id="tab-lists" class="tabbody">
       <div class="sub">
         <h4>➕ M3U listesi ekle</h4>
-        <input id="listName" placeholder="Liste adı (isteğe bağlı)" maxlength="60" style="margin-bottom:8px">
+        <input id="listName" placeholder="Liste adı (isteğe bağlı)" maxlength="60" style="margin-bottom:8px" aria-label="Liste adı">
         document.getElementById('listSource').addEventListener('contextmenu', function(e) {
   e.stopPropagation(); // Sağ tık menüsünün (yapıştır / seç) engellenmesini önle
 });
 document.getElementById('srcText').addEventListener('contextmenu', function(e) {
   e.stopPropagation();
 });
-<textarea id="listSource" placeholder="M3U bağlantısı (önerilen: otomatik güncellenir), Nuvio manifest bağlantısı veya liste içeriği…"></textarea>
+<textarea id="listSource" placeholder="M3U bağlantısı (önerilen: otomatik güncellenir), Nuvio manifest bağlantısı veya liste içeriği…" aria-label="Liste kaynağı"></textarea>
         <div class="row"><button class="btn primary" id="addLinkBtn">Bağlantıdan / metinden ekle</button><button class="btn" id="addFileBtn">📂 Cihazdan dosya</button></div>
         <div class="status" id="addStatus" role="status"></div>
         <p style="margin:8px 0 0">Aynı bağlantı tekrar eklenirse yeni liste açılmaz, var olan güncellenir. Aynı adlı kanal farklı gruplarda varsa tek grupta tutulur.</p>
       </div>
       <div class="sub">
         <h4>🔄 Otomatik güncelleme</h4>
-        <label class="chk"><input type="checkbox" id="optAutoUpdate"> Uygulama açıkken 7 günde bir bağlantılı listeleri arka planda güncelle</label>
+        <label class="chk"><input type="checkbox" id="optAutoUpdate"> Uygulama açıkken 7 günde bir GitHub canlı kanal/token listesini ve bağlantılı listeleri arka planda güncelle</label>
         <p id="updInfo"></p>
         <div class="row" style="align-items:center"><button class="btn primary" id="updNow" style="flex:0 0 auto">⟳ Şimdi güncelle</button><div class="progress" id="updBar" hidden><i></i></div></div>
         <div class="status" id="updMsg" role="status"></div>
+      </div>
+      <div class="sub">
+        <h4>🌐 GitHub Canlı Kanal Senkronizasyonu</h4>
+        <p style="margin:0 0 8px">GitHub reposundaki en güncel kanalları ve radyo listesini anında cihaza çeker.</p>
+        <div class="row"><button class="btn primary" id="syncGithubBtn">🌐 Türkiye Kanallarını Şimdi Çek &amp; Güncelle</button></div>
+        <div class="status" id="githubSyncStatus" role="status"></div>
       </div>
       <div class="sub">
         <h4>Listelerim <small style="color:var(--muted);font-weight:400">· sıra ana sayfadaki sırayla aynıdır</small></h4>
@@ -336,11 +347,11 @@ document.getElementById('srcText').addEventListener('contextmenu', function(e) {
     <div id="tab-lock" hidden class="tabbody">
       <div id="lockGate" style="display:flex;flex-direction:column;gap:8px">
         <p style="font-size:13px;color:var(--muted)">Kilit ayarlarını değiştirmek için PIN girin (varsayılan: 1234).</p>
-        <div class="row"><input type="password" id="gatePin" maxlength="4" inputmode="numeric" placeholder="PIN"><button class="btn primary" id="gateBtn" style="flex:0 0 auto">Aç</button></div>
+        <div class="row"><input type="password" id="gatePin" maxlength="4" inputmode="numeric" placeholder="PIN" aria-label="PIN"><button class="btn primary" id="gateBtn" style="flex:0 0 auto">Aç</button></div>
       </div>
       <div id="lockBody" hidden style="display:flex;flex-direction:column;gap:10px">
-        <div class="row"><input type="password" id="newPin" maxlength="4" inputmode="numeric" placeholder="Yeni PIN (4 rakam)"><button class="btn" id="newPinBtn" style="flex:0 0 auto">PIN güncelle</button></div>
-        <input id="lockSearch" placeholder="Kanal ara…">
+        <div class="row"><input type="password" id="newPin" maxlength="4" inputmode="numeric" placeholder="Yeni PIN (4 rakam)" aria-label="Yeni PIN"><button class="btn" id="newPinBtn" style="flex:0 0 auto">PIN güncelle</button></div>
+        <input id="lockSearch" placeholder="Kanal ara…" aria-label="Kanal ara">
         <div class="scroll" id="lockList"></div>
       </div>
     </div>
@@ -350,7 +361,7 @@ document.getElementById('srcText').addEventListener('contextmenu', function(e) {
         <p>Pasif (yayını durmuş / linki değişmiş) kanalları bulur. Önce aynı kanalın listedeki yedek bağlantılarını, sonra diğer listelerinizi ve genel katalogları tarar; çalışanla değiştirir. Eski bağlantı saklanır, kanalın sırası ve kilidi bozulmaz.</p>
         <label class="chk"><input type="checkbox" id="optAutoHeal"> Oynatıcıda yayın açılmazsa otomatik yeni link ara</label>
         <label class="chk"><input type="checkbox" id="optDefSources"> Varsayılan kaynakları kullan (iptv-org Türkiye, GitHub ana liste)</label>
-        <textarea id="srcText" placeholder="Ek kaynak liste bağlantıları (M3U), satır başına bir tane"></textarea>
+        <textarea id="srcText" placeholder="Ek kaynak liste bağlantıları (M3U), satır başına bir tane" aria-label="Ek kaynak liste bağlantıları"></textarea>
         <div class="row"><button class="btn" id="saveSrc">Kaynakları kaydet</button><button class="btn primary" id="repairAll">🩺 Tüm listeleri kontrol et &amp; onar</button></div>
         <div class="row" style="margin-top:8px;align-items:center"><div class="progress" id="repairBar2" hidden><i></i></div><button class="btn danger" id="stopRepairBtn2" hidden style="flex:0 0 auto">■ Durdur</button></div>
         <div class="status" id="repairMsg2" role="status"></div>
@@ -445,12 +456,27 @@ const S = { lists: [], locked: new Set(), favs: [], progress: [], byId: new Map(
 
 async function reload() {
   const d = await call('get_app_data');
-  if (!d || !d.lists) return;
-  S.lists = d.lists; S.locked = new Set(d.locked || []); S.favs = d.favorites || []; S.progress = d.progress || [];
+  if (!d) return;
+  S.lists = d.lists || [];
+  if (d.channels && d.channels.length && !S.lists.some(l => l.id === 'sys_main' || l.id === 'sys_channels')) {
+    S.lists.unshift({
+      id: 'sys_main',
+      name: '🇹🇷 Ulusal & Canlı Kanallar',
+      kind: 'system',
+      channels: d.channels
+    });
+  }
+  S.locked = new Set(d.locked || []); S.favs = d.favorites || []; S.progress = d.progress || [];
   S.settings = Object.assign(S.settings, d.settings || {});
   S.byId = new Map();
+  if (d.channels) d.channels.forEach(c => S.byId.set(c.id, c));
   S.lists.forEach(l => l.channels.forEach(c => { if (!S.byId.has(c.id)) S.byId.set(c.id, c); }));
+  if (playerOpen && ctxListId && !S.lists.some(l => l.id === ctxListId)) closePlayer();
   if (S.view.type === 'list' && !curList()) goHome();
+  if (S.lists.length && S.view.type === 'home') {
+    openView('list', S.lists[0].id);
+    return;
+  }
   renderAll(); applySettingsUi();
 }
 const curList = () => S.view.type === 'list' ? S.lists.find(l => l.id === S.view.id) || null : null;
@@ -648,10 +674,14 @@ $('#addFileBtn').addEventListener('click', async () => {
 
 function renderListManage() {
   const box = $('#listManage'), n = S.lists.length;
-  box.innerHTML = n ? S.lists.map((l, i) => `
+  box.innerHTML = n ? `
+    <div style="display:flex;justify-content:flex-end;margin-bottom:6px">
+      <button class="btn danger small" id="clearAllListsBtn" title="Tüm listeleri ve kanalları siler">🗑 Tüm Listeleri Sil (Sıfırla)</button>
+    </div>
+    ` + S.lists.map((l, i) => `
     <div class="lrow" data-id="${esc(l.id)}">
       <div class="meta"><b>${esc(l.name)}</b>
-        <span>${l.channels.length} kanal · ${l.kind === 'link' ? 'bağlantı' : l.kind === 'file' ? 'dosya' : l.kind === 'legacy' ? 'eski kayıt' : 'metin (güncellenemez)'}${l.checked ? ' · son kontrol ' + esc(fmtDate(l.checked)) : ''}</span>
+        <span>${l.channels.length} kanal · ${l.kind === 'link' ? 'bağlantı' : l.kind === 'file' ? 'dosya' : l.kind === 'legacy' ? 'eski kayıt' : l.kind === 'system' ? 'sistem listesi' : 'metin'}${l.checked ? ' · son kontrol ' + esc(fmtDate(l.checked)) : ''}</span>
         ${l.last_error ? `<span class="err">⚠ ${esc(l.last_error)}</span>` : ''}</div>
       <div class="reorder">
         <button class="mv" data-lmv="up" title="Yukarı" aria-label="Listeyi yukarı taşı">▲</button>
@@ -673,6 +703,18 @@ async function moveList(id, target) {
   } finally { movingList = false; }
 }
 $('#listManage').addEventListener('click', async e => {
+  const clearBtn = e.target.closest('#clearAllListsBtn');
+  if (clearBtn) {
+    if (clearBtn.classList.contains('confirm')) {
+      await call('clear_all_lists');
+      return reload();
+    }
+    clearBtn.classList.add('confirm');
+    clearBtn.textContent = '⚠️ Tümünü Sil?';
+    clearTimeout(delTimer);
+    delTimer = setTimeout(() => { clearBtn.classList.remove('confirm'); clearBtn.textContent = '🗑 Tüm Listeleri Sil (Sıfırla)'; }, 4000);
+    return;
+  }
   const row = e.target.closest('.lrow'); if (!row) return;
   const id = row.dataset.id, i = S.lists.findIndex(l => l.id === id);
   const mv = e.target.closest('[data-lmv]'), del = e.target.closest('[data-del]'), ref = e.target.closest('[data-refresh]');
@@ -716,6 +758,22 @@ $('#updNow').addEventListener('click', async () => {
   if (!r.success) return setStatus($('#updMsg'), '❌ ' + r.error, true);
   paintUpdate({ running: true, total: 1, done: 0 }); pollUpdate();
 });
+$('#syncGithubBtn').addEventListener('click', async () => {
+  const btn = $('#syncGithubBtn');
+  btn.disabled = true;
+  btn.textContent = '⏳ GitHub\'dan çekiliyor...';
+  const r = await call('force_github_sync');
+  btn.disabled = false;
+  btn.textContent = '🌐 Türkiye Kanallarını Şimdi Çek & Güncelle';
+  const st = $('#githubSyncStatus');
+  if (!r.success) {
+    setStatus(st, '❌ ' + (r.error || 'Güncellenemedi'), true);
+  } else {
+    const cleanup = r.removed ? ` · ${r.removed} yinelenen GitHub listesi kaldırıldı` : '';
+    setStatus(st, `✅ GitHub listesi güncellendi! ${r.total} kanal (Yeni: ${r.added}, Güncellenen: ${r.updated})${cleanup}`);
+    await reload();
+  }
+});
 
 /* ====================== oynatıcı ====================== */
 const player = $('#player'), video = $('#video'), radioBg = $('#radioBg'), statusEl = $('#status');
@@ -747,6 +805,52 @@ function updateTcBtn() {
   const b = $('#tcBtn'); b.classList.toggle('on', on);
   b.title = on ? 'Codec dönüştürme AÇIK (kapatmak için tıklayın)' : 'Codec dönüştürme (ses/görüntü sorunlarında deneyin)';
 }
+function updateTrackBtns() {
+  const audioBtn = $('#audioTrackBtn');
+  const subBtn = $('#subTrackBtn');
+
+  if (hls && hls.audioTracks && hls.audioTracks.length > 1) {
+    audioBtn.hidden = false;
+    const current = hls.audioTrack;
+    const track = hls.audioTracks[current] || hls.audioTracks[0];
+    audioBtn.title = `Ses / Dublaj: ${track.name || 'Ses ' + (current + 1)} (Değiştirmek için tıklayın)`;
+    audioBtn.classList.add('on');
+  } else {
+    audioBtn.hidden = true;
+  }
+
+  if (hls && hls.subtitleTracks && hls.subtitleTracks.length > 0) {
+    subBtn.hidden = false;
+    const current = hls.subtitleTrack;
+    const track = current >= 0 ? hls.subtitleTracks[current] : null;
+    subBtn.title = `Altyazı: ${track ? (track.name || 'Altyazı ' + (current + 1)) : 'Kapalı'} (Değiştirmek için tıklayın)`;
+    subBtn.classList.toggle('on', current >= 0);
+  } else {
+    subBtn.hidden = true;
+  }
+}
+
+$('#audioTrackBtn').addEventListener('click', () => {
+  if (!hls || !hls.audioTracks || hls.audioTracks.length <= 1) return;
+  showControls();
+  let next = (hls.audioTrack + 1) % hls.audioTracks.length;
+  hls.audioTrack = next;
+  const tr = hls.audioTracks[next];
+  toast(`🗣 Ses / Dublaj: ${tr.name || 'Ses ' + (next + 1)}`);
+  updateTrackBtns();
+});
+
+$('#subTrackBtn').addEventListener('click', () => {
+  if (!hls || !hls.subtitleTracks || hls.subtitleTracks.length === 0) return;
+  showControls();
+  let next = hls.subtitleTrack + 1;
+  if (next >= hls.subtitleTracks.length) next = -1;
+  hls.subtitleTrack = next;
+  const tr = next >= 0 ? hls.subtitleTracks[next] : null;
+  toast(tr ? `💬 Altyazı: ${tr.name || 'Altyazı ' + (next + 1)}` : '💬 Altyazı: Kapalı');
+  updateTrackBtns();
+});
+
 function setRadio(on, restart) {
   player.classList.toggle('radio', on);
   if (!on) return radioBg.pause();
@@ -822,7 +926,12 @@ function startHls(ch, token, url, ts) {
   hls = new Hls(cfg); tsMode = ts;
   const h = hls;
   h.loadSource(url); h.attachMedia(video);
-  h.on(Hls.Events.MANIFEST_PARSED, () => { if (token === playToken) video.play().catch(err => { if (token === playToken && err && err.name !== 'AbortError') recover(ch, token, 'error'); }); });
+  h.on(Hls.Events.MANIFEST_PARSED, () => {
+    updateTrackBtns();
+    if (token === playToken) video.play().catch(err => { if (token === playToken && err && err.name !== 'AbortError') recover(ch, token, 'error'); });
+  });
+  h.on(Hls.Events.AUDIO_TRACK_SWITCHED, () => updateTrackBtns());
+  h.on(Hls.Events.SUBTITLE_TRACK_SWITCH, () => updateTrackBtns());
   h.on(Hls.Events.ERROR, (_e, d) => {
     if (token !== playToken || !d.fatal) return;
     if (ts) { rec.tsFailed = true; stopTs(); teardown(); return loadDirect(ch, token); }   // tampon bozulduysa canlıya doğrudan dön
@@ -916,6 +1025,7 @@ video.addEventListener('timeupdate', () => { if (playerOpen) updateSeek(); });
 function saveProgress(force) {
   const ch = ctx[idx];
   if (!playerOpen || !ch || failed || tsMode || !isFinite(video.duration) || video.duration < 600 || !video.currentTime) return;
+  if (ctxListId && !S.lists.some(l => l.id === ctxListId)) return;
   const now = Date.now();
   if (!force && now - lastSave < 10000) return;
   lastSave = now;
@@ -940,8 +1050,9 @@ function closePlayer() {
   saveProgress(true);
   playerOpen = false; ++playToken;
   teardown(); stopTs(); setRadio(false); clearStatus(); hidePin(); $('#resumeNote').hidden = true;
+  $('#epgBox').style.display = 'none'; $('#epgTitle').textContent = ''; $('#epgNow').textContent = '';
   clearTimeout(hideTimer); player.classList.remove('controls-on');
-  player.hidden = true; ctx = []; idx = -1;
+  player.hidden = true; ctx = []; idx = -1; ctxListId = '';
   call('get_app_data').then(d => { if (d && d.progress) { S.progress = d.progress; renderAll(); } });
 }
 function step(dir) { if (ctx.length > 1) startAt((idx + dir + ctx.length) % ctx.length); showControls(); }
@@ -1116,7 +1227,7 @@ async function startRepair(scope) {
   if (!r.success) { setStatus($('#repairMsg'), '❌ ' + r.error, true); setStatus($('#repairMsg2'), '❌ ' + r.error, true); return; }
   paintRepair({ running: true, total: 1, done: 0, healed: 0, log: [], errors: [] }); pollRepair();
 }
-$('#checkListBtn').addEventListener('click', () => startRepair('list'));
+$('#checkListBtn').addEventListener('click', () => startRepair('all'));
 $('#repairAll').addEventListener('click', () => startRepair('all'));
 ['#stopRepairBtn', '#stopRepairBtn2'].forEach(id => $(id).addEventListener('click', () => call('cancel_repair')));
 
