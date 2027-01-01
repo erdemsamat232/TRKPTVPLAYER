@@ -1,7 +1,7 @@
 ﻿{
-  "version": "2.3.11",
-  "tag_name": "v2.3.11",
+  "version": "2.3.12",
+  "tag_name": "v2.3.12",
   "name": "Türk IPTV Desktop",
-  "release_notes": "FFmpeg yoksa açılışta indirilir; SHA-256 doğrulaması ve OpenH264 desteği eklendi",
+  "release_notes": "Program Files kurulumlarında uygulama güncellemesi için yönetici izni istenir",
   "download_url": "https://github.com/erdemsamat232/TRKPTVPLAYER/tree/master/Windows"
 }
