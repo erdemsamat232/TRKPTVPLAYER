@@ -1,0 +1,13 @@
+Third-party FFmpeg runtime component
+
+The application checks for an available FFmpeg executable at startup. If none is
+found, it downloads the pinned Windows LGPL shared build below from the upstream
+GitHub release, verifies the archive SHA-256, and extracts the executable and
+required DLLs to the user's local application data folder. The upstream
+LICENSE.txt is retained beside the installed files.
+
+Build: N-131247-g98908e3a4e
+Upstream release: https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/tag/autobuild-2027-01-01-12-40
+Archive: ffmpeg-N-131247-g98908e3a4e-win64-lgpl-shared.zip
+Archive SHA-256: 78b378b562c0ec9a71d1814bb7c1c384e11a32abf04cd4d767b4704eb3358092
+FFmpeg source revision: https://github.com/FFmpeg/FFmpeg/tree/98908e3a4e

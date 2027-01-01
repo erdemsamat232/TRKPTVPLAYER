@@ -12,13 +12,15 @@ Kaydettiğiniz M3U/Xtream liste adresleri ve Xtream sunucu, kullanıcı adı ve 
 
 ## Uygulama internete nerelere bağlanır?
 
-Güncelleme ve uygulama dosyaları için GitHub (`raw.githubusercontent.com`, `codeload.github.com`); kanal listeleri için `tr-tv.merihfiliz.workers.dev` ve `iptv-org.github.io`; EPG için `epgshare01.online` ve GitHub; onarım için `onureroz.com` kullanılabilir. Ayrıca sizin eklediğiniz liste, Xtream ve yayın adreslerine bağlanılır.
+Güncelleme ve uygulama dosyaları için GitHub (`raw.githubusercontent.com`, `codeload.github.com`); uygun bir FFmpeg uygulaması bilgisayarda bulunamazsa, FFmpeg bileşenini açılışta indirmek için GitHub Releases (`github.com`); kanal listeleri için `tr-tv.merihfiliz.workers.dev` ve `iptv-org.github.io`; EPG için `epgshare01.online` ve GitHub; onarım için `onureroz.com` kullanılabilir. Ayrıca sizin eklediğiniz liste, Xtream ve yayın adreslerine bağlanılır.
+
+FFmpeg indirmesi yalnızca bilgisayarda uygulamanın kullanabileceği bir FFmpeg bulunmadığında yapılır. Yaklaşık 82 MiB boyutundaki arşiv açılmadan önce sabitlenmiş SHA-256 özetiyle doğrulanır; indirilen bileşen kullanıcıya ait yerel uygulama verisi klasörüne kurulur. İndirme başarısız olursa uygulama açılır, ancak codec dönüştürme ve Durdur-İzle özellikleri kullanılamayabilir.
 
 Bu hizmetlerin sunucuları bağlantı sırasında IP adresinizi, bağlantı zamanını ve istenen adres gibi teknik bilgileri görebilir. Sunucuların kayıtları ve saklama süreleri ilgili hizmet sağlayıcıların kendi uygulamalarına tabidir; geliştirici bunları yönetmez.
 
 ## Bilgileri nasıl silebilirim?
 
-Tek bir listeyi uygulamadaki liste yönetiminden silebilirsiniz. Uygulamayı kapatıp `%APPDATA%\TurkIPDesktop` klasörünü silmek, bu klasördeki yerel listeleri, ayarları ve kullanım bilgilerini kaldırır. Özel `TURKIPTV_DATA` konumu kullanıyorsanız o klasörü silin. Bu işlem, daha önce bağlandığınız hizmet sağlayıcıların kendi sunucu kayıtlarını silmez.
+Tek bir listeyi uygulamadaki liste yönetiminden silebilirsiniz. Uygulamayı kapatıp `%APPDATA%\TurkIPDesktop` klasörünü silmek, bu klasördeki yerel listeleri, ayarları ve kullanım bilgilerini kaldırır. Özel `TURKIPTV_DATA` konumu kullanıyorsanız o klasörü silin. İndirilen FFmpeg bileşenini kaldırmak için `%LOCALAPPDATA%\TurkIPDesktop\ffmpeg` klasörünü silebilirsiniz. Bu işlem, daha önce bağlandığınız hizmet sağlayıcıların kendi sunucu kayıtlarını silmez.
 
 Gizlilik soruları ve kişisel veri talepleri için yukarıdaki e-posta adresine yazabilirsiniz.
 
